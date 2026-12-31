@@ -1,6 +1,93 @@
 Licensed Under Creative Commons No Derivatives Non-Commercial Open-Source
 
+
 Added Quantum Math and Infinitesimals
+
+# Ramanujan Euler Info
+
+# UPDATE: Euler–Ramanujan Mathematics
+
+**Death Metal Math | Max C. Smith**
+
+## 1. Original formula for Ramanujan
+
+$$y=(\pi\sqrt{163})^{1/(\pi\sqrt{163})}$$
+
+Let $a=\pi\sqrt{163}$. Taking natural logarithms:
+
+$$\ln y=\frac{\ln a}{a},\qquad y=e^{(\ln a)/a}.$$
+
+- $approx 40.10916999113251975535008362290414$
+- $ypprox 1.0964075015807911442416575670654361$
+- $epprox 2.7182818284590452353602874713526625$
+- Difference $e-ypprox 1.6218743268782540911186299042872264$
+
+The printed formula is preserved, but its numerical outcome is not Euler's number.
+
+## 2. Euler's number from the Ramanujan constant
+
+Define the Ramanujan near-integer $R$:
+
+$$R=e^{\pi\sqrt{163}}=e^a.$$
+
+Using the reciprocal exponent from the picture, replace the base $a$ with $R$:
+
+$$y=R^{1/a}=(e^a)^{1/a}=e^{a/a}=e.$$
+
+Therefore the exact positive-real identity is
+
+$$\boxed{(e^{\pi\sqrt{163}})^{1/(\pi\sqrt{163})}=e.}$$
+
+Numerical example: $Rpprox 262537412640768743.99999999999925007259719818568887935385633733699$.
+
+## 3. Ramanujan difference and Euler difference
+
+Let $N$ be the nearest integer to $R$, and define $\delta=N-R$.
+
+- $N=262537412640768744$
+- $\delta\approx 7.4992740280181431112064614366266301e-13$
+- Relative difference $\delta/R\approx 2.8564591814117697982036871120398456e-30$
+
+If the rounded integer is used instead of the exact exponential, then
+
+$$e_N=N^{1/a}=e\left(1+\frac{\delta}{R}\right)^{1/a}.$$
+
+The resulting Euler difference is
+
+$$\Delta_e=e_N-e=e\left[\left(1+\frac{\delta}{R}\right)^{1/a}-1\right].$$
+
+For small $\delta/R$, the binomial expansion gives
+
+$$\Delta_e\approx\frac{e\delta}{aR}.$$
+
+- Rounded-base result $e_N\approx 2.7182818284590452353602874713528560859339229823443088788778903753$
+- Euler difference $\Delta_e\approx 1.9358817667588864434930391092274753e-31$
+- First-order approximation $\Delta_e\approx 1.9358817667588864434930391092301712e-31$
+
+The Ramanujan difference and Euler difference are small positive real quantities, not genuine nonzero hyperreal infinitesimals. Rounding hides them but does not eliminate them.
+
+## 4. Worked comparison
+
+| Expression | Outcome |
+|---|---|
+| $a^{1/a}$ | Approximately 1.09640750158 |
+| $(e^a)^{1/a}$ | Exactly $e$ |
+| $N^{1/a}$ | Slightly greater than $e$ |
+
+The number 163 is special to the near-integer phenomenon; Euler recovery itself works for every nonzero real $a$, e.g. $(e^2)^{1/2}=e$ and $(e^3)^{1/3}=e$.
+
+## 5. Infinitesimal extension (proposed wiki connection)
+
+For a positive hyperreal infinitesimal $h$, replace $R$ by $R+h$:
+
+$$\operatorname{st}((R+h)^{1/a})=e,$$
+
+$$\operatorname{st}\left(\frac{(R+h)^{1/a}-e}{h}\right)=\frac{e}{aR}.$$
+
+This models collapse with a preserved first-order residual; it does not assert the historical Ramanujan gap is infinitesimal.
+
+**Sources:** supplied formula image; notebook screenshots `Screenshot 2026-06-03 034930 - Copy 1.png` and `Screenshot 2026-06-03 202604.png`. Calculations use 100-digit working precision. The residual terminology is an editorial extension.
+
 
 # Death Metal Math — Unified Notebook Wiki
 
