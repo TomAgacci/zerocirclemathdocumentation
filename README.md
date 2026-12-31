@@ -1,5 +1,874 @@
 Licensed Under Creative Commons No Derivatives Non-Commercial Open-Source
 
+Recovered Pages
+
+# Death Metal Math — Unified Notebook Wiki
+
+A consolidated reference to the retrieved notebook pages and attachments. Custom definitions and speculative interpretations are distinguished from established mathematics. This is a reconstruction, not a byte-for-byte notebook export.
+
+## Contents
+- [ Zero Circle](#-zero-circle)
+- [ Arithmetic and calculus](#-arithmetic-and-calculus)
+- [ Geometry and topology](#-geometry-and-topology)
+- [ Probability and logic](#-probability-and-logic)
+- [ Hyperfinite energy](#-hyperfinite-energy)
+- [ Number theory](#-number-theory)
+- [ Algebra and limits](#-algebra-and-limits)
+- [ Constants and philosophers](#-constants-and-philosophers)
+- [ Cosmology and applications](#-cosmology-and-applications)
+- [ Source inventory](#-source-inventory)
+- [ Open documentation gaps](#-open-documentation-gaps)
+- [ Personas and intellectual influences](#-personas-and-intellectual-influences)
+- [ General theories and Darby School](#-general-theories-and-darby-school)
+- [ HSN quantitative engine](#-hsn-quantitative-engine)
+- [ Master quantitative systems](#-master-quantitative-systems)
+- [ Original observations and proposed theories of Max C. Smith](#-original-observations-and-proposed-theories-of-max-c-smith)
+- [ Eldritch mathematics research program](#-eldritch-mathematics-research-program)
+- [ Sources for expanded chapters](#-sources-for-expanded-chapters)
+- [ Completion status](#-completion-status)
+- [ Ayn Rand and Zero Circle Economy](#-ayn-rand-and-zero-circle-economy)
+- [ Quantum mechanics and Zero Circle](#-quantum-mechanics-and-zero-circle)
+- [ MLPSDV Zero Circle node architecture](#-mlpsdv-zero-circle-node-architecture)
+- [ Further Eldritch branches](#-further-eldritch-branches)
+- [ 7-8-9 mathematical system](#-7-8-9-mathematical-system)
+- [ Peter Tosh Science System](#-peter-tosh-science-system)
+- [ Additional Zero Circle research index](#-additional-zero-circle-research-index)
+- [ Recovered source references](#-recovered-source-references)
+- [ Philosophical translation dictionary](#-philosophical-translation-dictionary)
+- [ Hyperreals, infinity and the Hyperreal Tail Codex](#-hyperreals-infinity-and-the-hyperreal-tail-codex)
+- [ Pulse-spectrum and safe compression](#-pulse-spectrum-and-safe-compression)
+- [ Eldritch mathematical candidate operators](#-eldritch-mathematical-candidate-operators)
+- [ ZCMS v3.0 Cosmophysics and v4.0 Quantum Gravity](#-zcms-v30-cosmophysics-and-v40-quantum-gravity)
+- [ Seven phases, calendar, relativity and geometry](#-seven-phases-calendar-relativity-and-geometry)
+- [ Tama, Pikmin, MEST and hidden-pair mathematics](#-tama-pikmin-mest-and-hidden-pair-mathematics)
+- [ Recovered source notes and status](#-recovered-source-notes-and-status)
+
+- [V.1 — Collapse taxonomy and number domains](#v1--collapse-taxonomy-and-number-domains)
+- [V.2 — ZC Inversion, Offset, Total and unified Collapse](#v2--zc-inversion-offset-total-and-unified-collapse)
+- [V.3 — Seven indeterminate limit forms and infinity outcomes](#v3--seven-indeterminate-limit-forms-and-infinity-outcomes)
+- [V.4 — Radical arithmetic and all root outcomes](#v4--radical-arithmetic-and-all-root-outcomes)
+- [V.5 — Complete Meacham radical branch analysis](#v5--complete-meacham-radical-branch-analysis)
+- [V.6 — New Infinity, π Eternity and parallel-number overlap](#v6--new-infinity-π-eternity-and-parallel-number-overlap)
+- [V.7 — Novel Quantitative Formula, Tama/Frullani mirror calculus](#v7--novel-quantitative-formula-tamafrullani-mirror-calculus)
+- [V.8 — Modular, totient and residue collapse beyond basic 420 reduction](#v8--modular-totient-and-residue-collapse-beyond-basic-420-reduction)
+- [V.9 — Matrix, differential, spectral and information collapse](#v9--matrix-differential-spectral-and-information-collapse)
+- [V.10 — Verification and implementation contract](#v10--verification-and-implementation-contract)
+- [V.11 — Source register and scope](#v11--source-register-and-scope)
+
+## Zero Circle
+
+The Zero Circle Mathematical System (ZCMS) proposes a cyclic foundation for arithmetic, geometry, probability and topology. Its base is the unit circle $S^1$:
+
+$$Z=e^{i\theta},\quad 0\leq\theta<2\pi.$$
+
+The notebook describes zero as the entire loop and numbers as phase displacements. This is a conceptual interpretation; the usual complex additive zero is not on the unit circle. The multiplicative identity is $e^{i0}=1$. A seven-phase circle diagram is mentioned in the briefing, but its individual labels are not available in the retrieved text. [S1, S4]
+
+## Arithmetic and calculus
+
+Custom angular operations:
+
+$$Z_1\oplus Z_2=e^{i(\theta_1+\theta_2)}$$
+$$Z_1\ominus Z_2=e^{i(\theta_1-\theta_2)}$$
+$$Z_1\otimes Z_2=e^{i\theta_1\theta_2}$$
+$$Z_1\oslash Z_2=e^{i\theta_1/\theta_2}.$$
+
+Addition and subtraction correspond to ordinary complex multiplication and division on the circle. Angular multiplication and division require a fixed choice of angle representative; division excludes $\theta_2=0$. These custom operations are not automatically a field structure.
+
+Standard phase calculus:
+
+$$\frac{d}{d\theta}e^{i\theta}=ie^{i\theta}$$
+$$\int e^{i\theta}\,d\theta=\frac{1}{i}e^{i\theta}+C.$$
+
+[S1]
+
+## Geometry and topology
+
+### Möbius strip
+
+$$x(u,v)=\left(1+\frac v2\cos\frac u2\right)\cos u$$
+$$y(u,v)=\left(1+\frac v2\cos\frac u2\right)\sin u$$
+$$z(u,v)=\frac v2\sin\frac u2$$
+
+with $u\in[0,2\pi]$ and $v\in[-1,1]$. Uniform scaling multiplies all three coordinates by the same factor (for example, 2). The strip is non-orientable; the notebook interprets the half-twist as duality. [S1, S2, S4]
+
+### Twisted toroidal surface
+
+A rendered surface has a blue-green-yellow-red gradient and approximate coordinate ranges $x\in[-3,3]$, $y\in[-2.5,2.5]$, $z\in[-1,1]$. No explicit equation is supplied. The guide proposes a Zero Circle × Möbius hybrid, not a verified topological classification. Further topics include curvature, torsion, orientability, multi-twist strips and Klein bottles. [S1, S2]
+
+## Probability and logic
+
+XZM Entropy RNG proposes uniformly distributed phase. The XZM-d20 and dice suite partition the circle into equal arcs (20 for d20, 12 for d12). The arc index is the outcome. A conventional implementation of that proposal is $k=1+\lfloor n\theta/(2\pi)\rfloor$ for uniform $\theta\in[0,2\pi)$, giving probability $1/n$ per outcome. This implementation formula is an editorial addition, not a recovered source equation.
+
+Phase logic: true = $e^{i0}$; false = $e^{i\pi}$; other phases = uncertain. Operators are proposed as rotations, but complete truth tables are not specified. [S1]
+
+## Hyperfinite energy
+
+The source gives:
+
+$$E_H=\sum_{k=1}^{H}e_k=\alpha H\varepsilon^2=\alpha\varepsilon=\frac{\alpha}{H}.$$
+
+The equality uses $\varepsilon=1/H$ and equal contributions $e_k=\alpha\varepsilon^2$. For fixed finite $\alpha$, the expression tends to zero as $H\to\infty$. It is a mathematical model, not a demonstrated physical energy law. [S1, S4]
+
+## Number theory
+
+Euler's totient example:
+
+$$p=4,294,967,297$$
+$$p-1=4,294,967,296=2^{32}$$
+$$\varphi(2^k)=2^k-2^{k-1}=2^{k-1}\quad(k\geq1)$$
+$$x=\varphi(p-1)=2^{31}=2,147,483,648.$$
+
+The calculation does not require $p$ to be prime. Another source states:
+
+$$\varphi(x-1)\text{ is even for integer }x-1\geq3.$$
+
+The guide interprets totients as phase coprimality. [S1, S4, S18, S19]
+
+## Algebra and limits
+
+Radical fraction in the guide:
+
+$$\frac{-y\sqrt{x}}{-x\sqrt{y}}=\frac{y\sqrt{x}}{x\sqrt{y}}.$$
+
+For positive real $x,y$, this also simplifies to $\sqrt{y/x}$ (editorial derivation). The sign cancellation requires nonzero denominator. [S1, S4]
+
+Screenshot exercise:
+
+$$4(y+3)+7=3$$
+$$4y+19=3\implies4y=-16\implies y=-4.$$
+
+The solution is added here. [S17]
+
+The guide records the proposed statement $\infty\cdot|x|=\infty\cdot0$ only when $x=0$. In standard limit arithmetic, $0\cdot\infty$ is indeterminate, so this is not a valid ordinary equation. The briefing mentions cases $x\geq1$ and $x\ne1$, but does not preserve their complete derivations. [S1, S4]
+
+## Constants and philosophers
+
+### Leonhard Euler
+
+The retrieved sources explicitly name Euler in the totient material and identify Euler's number $e\approx2.718281828459045$. The totient formula is given above. The following conventional identity connects the circle and complex exponential:
+
+$$e^{i\theta}=\cos\theta+i\sin\theta.$$
+
+This expanded identity is editorial context for the guide's exponential representation. [S1, S4, S18, S20]
+
+### Near-integer exponential involving 163
+
+The source screenshot gives $x\approx e^{\pi\sqrt{163}}$ and derives:
+
+$$\ln x=\pi\sqrt{163},\qquad e=x^{1/(\pi\sqrt{163})}$$
+
+The equality is exact if $x$ is defined as that exponential; the rounded near-integer is only approximate. A separate screenshot contains the distinct formula:
+
+$$y=(\pi\sqrt{163})^{1/(\pi\sqrt{163})}.$$
+
+Do not conflate the two bases. [S6, S20]
+
+### GAL notation
+
+A screenshot reads:
+
+$$\pi=G_{AL}(3)=\mathrm{st}(\pi)+d_\infty.$$
+
+The definitions of $G_{AL}$, st and $d_\infty$ are not provided in the retrieved screenshot; the equation is preserved without asserting its validity. [S12]
+
+### Historical attribution gaps
+
+The retrieved notebook text does not contain a complete philosopher roster or a philosopher-by-philosopher equation list. No identities are inferred from portraits. Additional historical attributions should be added only from explicit textual sources. Euler is the named mathematical attribution recoverable in these materials.
+
+## Cosmology and applications
+
+The proposed universe model is $U(t)=e^{i\theta(t)}$. This encodes phase; it does not by itself specify physical expansion. Symbolic language is proposed using rotations and reflections. Applications listed include RNG, geometry engines, IAAS vehicle topology, energy models and symbolic computation. [S1]
+
+The IAAS concept sketch includes rotary/non-rotary catalyst, gas power, no computer, three cylinders, hemp ethanol exports, an 80 MPG target, and a hybrid computer/battery/ethanol-hemp concept. These are design notes, not measured performance. [S14, S15]
+
+Other attachments show stylized 3D scenes, trees, bench-like geometry, blue and purple twisted meshes, orange converging geometry and angular blue/green surfaces. Their underlying equations or source code are not supplied. [S5, S7–S11]
+
+## Source inventory
+
+Notebook reference IDs are retained for traceability. Images are described rather than embedded; this file contains the recoverable mathematical text, not the original image binaries.
+
+| ID | Source | Reference |
+|---|---|---|
+| S1 | Zero Circle Mathematics — Full System Guide | turn1search1 |
+| S2 | Briefing on Uploaded Mathematical Visualizations | turn1search2 |
+| S3 | Making an Edit (only an edit acknowledgment) | turn1search3 |
+| S4 | Briefing on All Uploaded Sources | turn1search4 |
+| S5 | image 247.png | turn1search5 |
+| S6 | Screenshot 2026-06-03 034930 - Copy 1.png | turn1search6 |
+| S7 | Screenshot 2026-06-07 053141.png | turn1search7 |
+| S8 | Screenshot 2026-06-07 053130.png | turn1search8 |
+| S9 | image 248.png | turn1search9 |
+| S10 | image 249.png | turn1search10 |
+| S11 | image 250.png | turn1search11 |
+| S12 | Screenshot 2026-06-04 174943 - Copy.png | turn1search12 |
+| S13 | 61093b8ff2b09470863b816ca76d1e03 - Copy (2) - Copy - Copy.jpg (portrait; no mathematical text) | turn1search13 |
+| S14 | image 251.png | turn1search14 |
+| S15 | image 252.png (duplicate concept sketch) | turn1search15 |
+| S16 | image 253.png (vehicle photograph) | turn1search16 |
+| S17 | WIN_20260605_15_19_53_Pro.jpg | turn1search17 |
+| S18 | Screenshot 2026-06-03 124453.png | turn1search18 |
+| S19 | Screenshot 2026-06-03 172035.png | turn1search19 |
+| S20 | Screenshot 2026-06-03 202604.png | turn1search20 |
+
+## Open documentation gaps
+
+Seven-phase labels, complete philosopher list, GAL definitions, full limit derivations, twisted torus equation, RNG implementation and physical validation remain unavailable or unspecified in the retrieved materials.
+
+
+# Part II — Intellectual foundations and quantitative systems
+
+**Compiler and original project attribution: Max C. Smith.** Historical ideas are not claimed as inventions of Smith; the named computational adaptations are project-specific. This edition includes every item in the preceding chat inventory, but does not claim to recover unseen notebook pages. Descriptive connections below document the project's framing, not independent historical proof.
+
+## Personas and intellectual influences
+
+| Persona | Project connection | Mathematical status |
+|---|---|---|
+| Ayn Rand | Objectivism, value cycles, quad markets and proposed economic sociology | Philosophical inspiration; no recovered Rand-authored equation |
+| Peter Tosh | Equilcentricity, coagulation, molecular formation and form | Smith’s named conceptual science system |
+| Max C. Smith | Original observations, proposed frameworks, synthesis | ZCMS and project-specific models |
+| Darby Crash | Darby School, Germs sciences | Cultural inspiration; no historical equation established |
+| H. P. Lovecraft | Eldritch mathematics, cosmic indifference | Literary inspiration; no historical equation established |
+| Martin Heidegger | Being, groundedness, contextual existence | HSN computational lens |
+| Baruch Spinoza | Substance, unity, necessity, continuity | HSN computational lens |
+| Friedrich Nietzsche | Force, intensity, valuation | HSN computational lens |
+| Confucius | Philosophical and ethical concepts | No equation recovered |
+| Michio Kaku | String theory and dimensional extensions | Inspiration for speculative ZCMS extensions |
+| Leonhard Euler | Complex exponentials, circular mathematics, totient function | Established mathematical identities |
+| X Rum Bubba | Dioretix | Named work; full text unavailable |
+| Meacham | Meacham Quantitative System | Named radical equation; identity details unavailable |
+| Murphy | Murphy's law and Smith's philosophical interpretation | No predictive law recovered |
+
+## General theories and Darby School
+
+Darby School and Germs sciences are presented as satire for entertainment, not an assertion of spiritual authority or a method of coercion. The proposed topics include:
+
+- Being, nothingness and infinity: the relation between possession, absence and existence.
+- Cosmic indifference: a literary lens for considering scales outside human concerns.
+- Non-Euclidean geometry: geometric models not restricted to ordinary Euclidean assumptions.
+- Substance and continuity: the Spinoza-inspired unity lens.
+- Force and intensity: the Nietzsche-inspired valuation lens.
+- Golden mean and golden ratio: distinct ideas, one concerning moderation and the other a numerical proportion.
+- Consciousness and perception: distinctions between experience, interpretation and evidence.
+- Logic and deduction: conclusions derived from assumptions; uncertain premises cannot guarantee true conclusions.
+- Eight levels of attention: a proposed hierarchy of attention, from self through collective life, physical and spiritual domains to infinity. Not a validated psychological scale.
+- Karma and spontaneity: philosophical subjects, not demonstrated physical laws.
+- Darby School and Germs sciences: satire, critical thought and common technical sense.
+- Dioretix by X Rum Bubba: referenced work; content not recovered.
+- Hyperfinite energy: the inverse-resolution model in Part I.
+- Entropy and information theory: uncertainty and information as mathematical quantities.
+- String theory: a theoretical physics topic motivating proposed dimensional extensions.
+- Category theory: composition, objects, morphisms, monads and coalgebras.
+- Quantum mathematics: operator-based descriptions of states; no validated ZCMS quantum theory is established.
+
+Additional Darby School themes recovered: will to survive, benefits of germs, looking up unfamiliar words, unconscious/conscious distinctions, identifying trouble sources, Confucius, Murphy's law, argument and logical solvents, engrams, finding sources, difficult arguers, assumed differences, nutrition and meditation, correlation versus causation, and avoiding ill-considered automatic responses. Full original treatment is not available.
+
+## HSN quantitative engine
+
+The Heidegger–Spinoza–Nietzsche Quantitative Engine assigns three conceptual lenses to a subject. The project code uses normalized nonnegative weights:
+
+$$w_H'=w_H/W,\quad w_S'=w_S/W,\quad w_N'=w_N/W,\qquad W=w_H+w_S+w_N.$$
+
+For zero total, the revised code uses equal weights. The six profile coordinates are groundedness, world integration, continuity, unity, intensity and contrast. A recovered Heidegger profile is $(0.9,0.85,0.5,0.6,0.55,0.4)$. Other complete profiles were not recovered. These scores are engineered heuristics, not measured philosopher-authored constants.
+
+The project uses the golden ratio band:
+
+$$\phi=\frac{1+\sqrt5}{2},\quad L=1/\phi,\quad U=\phi,\quad x_*=1.$$
+
+Recovered implementation parameters: $\alpha=2$, learning rate $\eta=10^{-3}$, correction rate $\lambda=10^{-3}$, truth-weight parameter $\beta=1$.
+
+For output vector $o$, the code defines intensity $I=\operatorname{mean}(|o|)$ and force proxy $F=\operatorname{mean}(o^2)$. The necessity iteration is $v_{k+1}=(v_k+\bar v_k)/2$. A clearing score is $\sigma(\beta(v-\bar v))$, with $\sigma(t)=1/(1+e^{-t})$. These are modern computational adaptations, not historical equations by the three philosophers.
+
+## Master quantitative systems
+
+| System | Recovered mathematical structure |
+|---|---|
+| Right Hand Quantitative | $y=f(x)$ |
+| Left Hand Quantitative | $x=g(y)$ |
+| Right Hand Left Hand Quantitative | $F(x,y)=G(x,y)$ |
+| Twin Poles Global Tightrope | $y-y_1=m(x-x_1)$ |
+| Kool Quantitative | $y=\alpha x+\beta$ |
+| Zero Circle Math Quantitative | $X=e^{i2\pi x/P}$ |
+| Zero Circle Mathematics Quantitative (ZCMS) | $\Delta=\operatorname{Arg}(Y\overline X)$ |
+| Unified X-to-Y Quantitative | $A=e^{i(\theta_x+\Delta/2)}$ |
+| Meacham Quantitative | radical ratio below |
+| 420 Reduction | simultaneous congruences below |
+| Integral Opposite Quantitative | integration and differentiation |
+| GAL mathematics | custom constant notation, Part I |
+| XZM probability | uniform phase and arc indices |
+| Pulse-spectrum mathematics | spectral models, definitions incomplete |
+| Accumulator Monad algebra | composition and safe compression, definitions incomplete |
+
+A slope for two distinct horizontal coordinates is $m=(y_2-y_1)/(x_2-x_1)$. Recovering missing values requires sufficient independent constraints; these systems cannot guarantee prediction from arbitrary partial information.
+
+### Unified X-to-Y
+
+For positive period $P$:
+
+$$\theta_x=2\pi x/P,\quad\theta_y=2\pi y/P$$
+$$X=e^{i\theta_x},\quad Y=e^{i\theta_y}$$
+$$\Delta_{xy}=\operatorname{Arg}(Y\overline X),\quad D_{xy}=|\Delta_{xy}|$$
+$$S_{xy}=\frac{1+\cos\Delta_{xy}}2$$
+$$A=e^{i(\theta_x+\Delta_{xy}/2)}$$
+$$a=\frac{P}{2\pi}(\operatorname{Arg}(A)\bmod 2\pi).$$
+
+This returns a circular midpoint modulo P. Antipodal inputs require a convention for the ambiguous midpoint. Distinct values separated by P map to the same phase.
+
+### Meacham quantitative
+
+$$\frac{x\sqrt{-y}}{y\sqrt{-x}}=\frac{-y\sqrt{x}}{-x\sqrt{y}}.$$
+
+For positive real x and y using principal complex square roots, the left side is $\sqrt{x/y}$ and the right side is $\sqrt{y/x}$, so equality requires $x=y$. This is a conditional equation, not a universal identity.
+
+### 420 Reduction System
+
+$$D(x,y)=A(x,y)-B(x,y),\qquad D(x,y)\equiv0\pmod{420}.$$
+$$420=4\cdot3\cdot5\cdot7.$$
+
+Solve congruences modulo 4, 3, 5 and 7, then reconstruct:
+
+$$x\equiv105x_4+280x_3+336x_5+120x_7\pmod{420}$$
+$$y\equiv105y_4+280y_3+336y_5+120y_7\pmod{420}.$$
+
+For units x,y modulo 420, define XANDYMIX $z\equiv xy^{-1}$ and YANDXMIX $z^{-1}\equiv yx^{-1}$. If these agree, $z^2\equiv1\pmod{420}$. Reconstruct z using the same coefficients. Verify against the original equation: modular satisfaction alone does not imply exact equality.
+
+### Integral Opposite Quantitative
+
+$$\frac{df}{dt}=\lim_{h\to0}\frac{f(t+h)-f(t)}h,\qquad \int f(x)\,dx=F(x)+C.$$
+
+If $f'(x)=-y$, then $y=-f'(x)$. Integration and differentiation are inverse operations with suitable regularity and constants; they are not inherently negatives of each other.
+
+### Custom infinity notation
+
+Smith's recovered proposed notation:
+
+$$\infty[x]=0_\infty\quad(x>1\;\text{or}\;x\ne1),\qquad x=55A^2,\quad y=A.$$
+
+The condition is equivalent to $x\ne1$. The operator and output are not standard mathematical objects and require definitions. The second pair implies $x=55y^2$ independently.
+
+## Original observations and proposed theories of Max C. Smith
+
+- Zero is interpreted as an entire circular structure rather than a single point.
+- “being with everything you are with nothing, being with nothing you'll be with everything” is a philosophical proposition, not an established theorem.
+- Fungus operator: a proposed measure of spore-like configurations inside a pulse spectrum.
+- Speculative energy/mass classification: Smith proposed 99.99% free-flowing energy and two .005 portions, with steam and fungus used figuratively. Units and physical interpretation require clarification. This is not an experimentally established particle-mass model.
+- Eldritch operators and spectral regions: proposed regions outside human perception.
+- Eldritch loop-quad-phase dynamics: proposed cyclic dynamics; exact update laws unavailable.
+- Zero-phase collapse: proposed convergence or collapse to a reference phase.
+- Eldritch cosmogenesis: proposed origin of the Zero Circle.
+- Quantitative reconstruction: infer missing information from known constraints; underdetermination must be reported.
+- Murphy's law interpretation: the notion that an unchangeable wrong may be someone else's right.
+- Infinity, mathematics and philosophical existence: a conceptual connection requiring explicit axioms for mathematical use.
+
+## Eldritch mathematics research program
+
+The following is the recovered proposed scope, not a set of proven results. Each entry identifies the intended topic; exact historical project equations were not recovered where absent.
+
+- Lovecraft-style pulse spectrum; Eldritch Modes; Cosmic Indifference Operator.
+- Eldritch operators warping the Zero Circle; non-Euclidean pulse geometries.
+- Accumulator Monad, coalgebraic unfolding firewall, spectral firewall, safe compression sub-monad or idempotent monad, Zero Circle safety axiom.
+- Nonlinear pulse interactions; pulse compression laws; Eldritch loop-quad-phase dynamics.
+- Eldritch functorial towers; fixed-point theorems; zero-phase collapse; cosmology.
+- Eldritch tensor categories; homotopy theory; gauge fields; quantum operators.
+- Eldritch differential equations; entropy and thermodynamics; information theory; black-hole-like structures.
+- Eldritch cosmological constants; particle taxonomy; Einstein-like field equations; dimensional extensions.
+- Michio Kaku-inspired string theory; category-theoretic universe; Turing-beyond computational model; consciousness operators.
+- Eldritch ethics; language theory; paraconsistent logic; cosmogenesis.
+
+No claim of physical validation, proof of new fixed-point theorems, or computation beyond Turing machines follows from these names. Formal development needs domains, operators, axioms and proofs.
+
+## Sources for expanded chapters
+
+- Notebook: Zero Circle Mathematics — Full System Guide (turn4search51); mathematical visualizations briefing (turn4search52); edit acknowledgment (turn4search53); all-source briefing (turn4search54).
+- Notebook attachments: turn4search55 through turn4search70, individually indexed in Part I where available.
+- User's Darby School discussions, Dec 16 2026: https://m365.cloud.microsoft/chat/conversation/19:l19PETXfnNcCtVo0E3nA9QQ-0PxafxJTIUxy66-98YY1@thread.v2 (turn3search78).
+- Quantitative Systems Master Table and 420 reduction, Dec 16 2026: https://m365.cloud.microsoft/chat/conversation/19:IeXPnoYROptNWtDjVftcsfCT_3lB0YzL5FeeORjmbLo1@thread.v2 (turn3search80).
+- Unified circular formula, Dec 16 2026: https://m365.cloud.microsoft/chat/conversation/19:K5fVfFpTDx-qnL9RY9juc4eqbFGeetFreZHUmQOim3s1@thread.v2 (turn3search81).
+- HSN code, Nov 10 2026: https://m365.cloud.microsoft/chat/conversation/19:DBCr5f-Xem4XZtp4DAIczV0VBFNqYI6FIj3vaRBBoNY1@thread.v2 (turn3search83).
+- HSN quantitative profiles, Nov 5 2026: https://m365.cloud.microsoft/chat/conversation/19:aC9AMIMYIi52eLNcaKecN02vlvhyFjYOlag-ve5-El01@thread.v2 (turn3search84).
+- Eldritch research and original observations, June 4 2026: https://m365.cloud.microsoft/chat/conversation/19:pdXYd_-Qok9tbWjnQHkmK3GWDdFCwfTIgxSbQ3UPrq01@thread.v2 (turn3search89).
+
+## Completion status
+
+Every named persona, general theory, quantitative system and original observation in the immediately preceding chat inventory is included. Some original derivations and historical source texts remain unavailable. The wiki distinguishes recovered equations, editorial explanations and undeveloped proposals. No missing text is represented as recovered.
+
+
+# Part III — Ayn Rand, quantum theories and additional recovered systems
+
+## Ayn Rand and Zero Circle Economy
+
+Smith explicitly requested an Ayn Rand economy: Zero Circle Economy, value cycles and quad markets, and the relationship of Rand's economics to Zero Circle mathematics. He also proposed studying “sins against crime” in relation to economic philosophy, sociology and policing laws. These are project questions, not conclusions about law or actual crime prevention. Rand's Objectivism is the philosophical context; no original Rand mathematical equation was recovered.
+
+An illustrative new formalization (not a recovered equation) represents a market cycle by $V(\theta)=v_0+a\cos\theta+b\sin\theta$. Four equal phase sectors form a quad market; their economic meaning must be explicitly defined and empirically tested. No claim of guaranteed market prediction follows.
+
+## Quantum mechanics and Zero Circle
+
+The recovered June 4 requests explicitly include Zero Circle Quantum Mechanics, hyperreal extension, wave/phase models, field theory, physical dynamics and relativity. The Eldritch program includes quantum operators, gauge fields, particle taxonomy and string theory. Their original full derivations were not retrieved. The following conventional equations are editorial mathematical background, not recovered Smith equations or an attribution to Rand.
+
+### Quantum state and phase
+
+$$|\psi\rangle=\alpha|0\rangle+\beta|1\rangle,\quad |\alpha|^2+|\beta|^2=1.$$
+$$|\psi\rangle=\cos(\vartheta/2)|0\rangle+e^{i\varphi}\sin(\vartheta/2)|1\rangle.$$
+
+The relative phase resembles a Zero Circle coordinate, but a full pure qubit requires two angles. Global phase is physically irrelevant for a standalone quantum state.
+
+### Dynamics and measurement
+
+$$i\hbar\partial_t|\psi\rangle=\hat H|\psi\rangle.$$
+$$U(t)=e^{-i\hat Ht/\hbar}$$
+for time-independent Hermitian H. The Born rule is $p_j=\langle\psi|P_j|\psi\rangle$. Conditional projective measurement update is $|\psi_j\rangle=P_j|\psi\rangle/\sqrt{p_j}$ for nonzero probability. A custom zero-phase collapse is not automatically quantum measurement.
+
+### Operators, uncertainty and entanglement
+
+$$[\hat x,\hat p]=i\hbar I,\quad \Delta x\Delta p\ge\hbar/2.$$
+$$|\Phi^+\rangle=(|00\rangle+|11\rangle)/\sqrt2.$$
+$$\rho=|\psi\rangle\langle\psi|,\quad S(\rho)=-\operatorname{Tr}(\rho\ln\rho).$$
+These are standard reference equations for quantum operators, tensor products and entropy. The Eldritch equivalents remain proposed extensions.
+
+## MLPSDV Zero Circle node architecture
+
+Recovered June 11 project requests (names preserved):
+
+- ZC_Inversion, ZC_Offset, ZC_Total, ZC_Collapse: inversion, offset, total and unified collapse modes.
+- ZC_Spectral, ZC_Pulse, ZC_Field: spectral bands, temporal pulses and continuous fields.
+- ZC_Topology, ZC_Manifold, ZC_Singularity: topology distortion, curvature and singularity detection.
+- ZC_Horizon, ZC_Flux, ZC_Quantum: horizon boundaries, flux and quantized MLPSDV states.
+- ZC_Entropy, ZC_Wormhole, ZC_Cascade: entropy gradients, paired topological tunnels and cascading reactions.
+- ZC_Chrono, ZC_Gravity, ZC_Anomaly: time dilation, curvature attraction and irregularities.
+- ZC_QuantumFlux, ZC_Boundary, ZC_Operator: state transitions, membranes and composition.
+- ZC_Superposition, ZC_Resonance, ZC_Compiler: superposed fields, harmonics and bytecode compilation.
+- ZC_Interpreter, ZC_VirtualMachine, ZC_Lattice: execution and lattice models.
+- ZC_Language, ZC_Runtime, ZC_Kernel: scripting, runtime and GPU compute.
+- ZC_OS, ZC_Network, ZC_Genesis: scheduling, distributed computation and universe simulation.
+- ZC_Continuum, ZC_Observer, ZC_Paradox: spacetime, observer-dependent collapse and contradictions.
+- ZC_Continuity, ZC_Identity, ZC_Oracle: smoothness, identity and predictive inference.
+- ZC_Convergence, ZC_Transcend, ZC_Archetype: attractors, escaping manifold constraints and patterns.
+- ZC_SingularityTree, ZC_Metafield, ZC_Abstraction: hierarchical evolution, fields acting on fields and symbolic abstraction.
+
+These are requested software/model concepts, not evidence of implemented nodes or physical phenomena.
+
+## Further Eldritch branches
+
+Eldritch epistemology, ritual mathematics, temporal mechanics, biological models (fungus-sector lifeforms), sociology, metaphysics of identity, cosmological cycles and mathematics of dreams. Smith explicitly excluded Freud's Interpretation of Dreams and false dream theories.
+
+## 7-8-9 mathematical system
+
+Smith requested representations using digits 7, 8 and 9, including arithmetic, algebra, calculus, trigonometry, matrix algebra, complex numbers, differential equations, vector calculus, linear algebra and quantum operators. A conventional illustrative encoding is $1=9-8$, $0=7-7$, $2=9-7$. All integers can be built from repeated unit addition or subtraction. This changes notation rather than quantum physics.
+
+## Peter Tosh Science System
+
+Smith's proposed conceptual progression is $E\to K\to M\to F$: equilcentricity, coagulation, molecular formation, form. The circular geometry is $r=\sqrt{x^2+y^2}$ and $(x-a)^2+(y-b)^2=r^2$. Aggregation and chemical bonding are distinct processes; their order is not universal. The project uses the name Peter Tosh as a cultural reference, not as historical attribution of these equations.
+
+## Additional Zero Circle research index
+
+Notation; arithmetic; real-number mapping; hyperreal extension; wave and phase models; multiplication tables; symmetry; complex embedding; physical dynamics; calculus; field theory; symbolic language; cosmology; algebra; quantum mechanics; topology; lore; logic; computation; metrics; philosophy; written and spoken language; mythology; ethics; calendar and date notation; rituals; architecture; music; value cycles and quad markets; 12/24-hour conversion; 7/10-day systems; space time zones; relativity and space calendar; ZCMS v1.0 proposed standard. The original request also named warfare as a topic; no operational material is included.
+
+## Recovered source references
+
+- Ayn Rand, economy and quantum mechanics: June 4, 2026, https://m365.cloud.microsoft/chat/conversation/19:Q2_dWIvjAj0rZhJykWUI5S2djKUuGEU3GH6NczYjvpA1@thread.v2 (turn5search98).
+- Rand sociology and Eldritch branches: June 4, 2026, turn5search97.
+- MLPSDV nodes: June 11, 2026, https://m365.cloud.microsoft/chat/conversation/19:cy-WfH67rucadK6y_hOvhaEOHB0uWhV95ustdX5_7F41@thread.v2 (turn5search95).
+- 7-8-9 quantum operator project: Oct 12, 2026, turn5search92.
+- Peter Tosh Science System: Dec 12, 2026, turn5search91.
+
+
+# Part IV — Foundations, translations and mathematical development
+
+This chapter expands the outstanding audit. **Recovered** denotes wording or equations available from Smith's notes; **proposed formalization** denotes new mathematical models constructed for this edition, not previously recovered formulas. The models are a research specification, not validated physics or ethical laws.
+
+## Philosophical translation dictionary
+
+| Figure or persona | Concept in project notes | Proposed mathematical translation |
+|---|---|---|
+| Aristotle | Golden mean | Context-dependent target and deviation loss |
+| Richard Dawkins | Generative succession | Variation and selection on a population |
+| David Hume | Limits of induction; Nietzsche comparison | Evidence-conditioned inference |
+| Srinivasa Ramanujan | Near-integer and hyperreal research | Exponential residual |
+| Heidegger | Context and unconcealment | Evidence score conditional on context |
+| Spinoza | Nature, necessity and unity | Constraint consistency and fixed points |
+| Nietzsche | Force and valuation | Weighted intensity and objectives |
+| Ayn Rand | Individual value and voluntary exchange | Individual utility and feasible exchange |
+| Confucius | Relational ethical conduct | Reciprocity constraint |
+| Darby Crash | Darby School satire and critical thinking | Argument verification and response delay |
+| H. P. Lovecraft | Cosmic indifference | Human-scale spectral projection |
+| Michio Kaku | Dimensional extensions and strings | Parameterized higher-dimensional fields |
+| Peter Tosh | Equilcentricity and form | Equilibrium and geometric organization |
+| X Rum Bubba | Dioretix | Original work unavailable; no invented attribution |
+| Meacham | Radical equation | Conditional equation already preserved |
+| Murphy | Conflicting outcomes | Risk and perspective-dependent objectives |
+| Euler | Exponentials and totients | Standard mathematical identities |
+| Max C. Smith | Synthesis and original proposed systems | All project-specific models and research questions |
+
+The translations are analogies and modeling choices, not equations authored by the philosophers. Aristotle's ethical mean is contextual, not a claim that virtue equals the golden ratio (Stanford Encyclopedia of Philosophy, https://plato.stanford.edu/archives/sum2004/entries/aristotle-ethics/index.html).
+
+### Authority–Liberation Theory and Ethical Manifold (proposed formalization)
+
+Let a,l in [0,1] represent explicitly defined constraint and autonomy scores, c represent context and w_i nonnegative weights. Define
+
+$$J(a,l;c)=w_1(a-a_*(c))^2+w_2(l-l_*(c))^2+w_3 C(a,l;c)^2.$$
+
+Here C is a chosen consistency residual. Minimize J over the feasible region, not over people's inherent worth. Example a*=0.4, l*=0.7, C=0 and w1=w2=1 gives J(0.6,0.6)=0.05. The zero-loss target is (0.4,0.7). This is a toy objective, not an empirical social law.
+
+An Ethical Manifold can be represented as a smooth state space M with positive definite metric g; squared infinitesimal distance is $ds^2=g_{ij}dq^idq^j$. A Totality-Embedded Ethical Cosmogram maps state q to a circle phase $e^{i\theta(q)}$ while retaining q separately to avoid information loss. The Meta-Codex is the collection of definitions, provenance, rules and tests.
+
+For Authority–Liberation Fractal Field Equations, a candidate iterative field model is
+
+$$\partial_t q=D\nabla^2q-\nabla_q J,\qquad q_{n+1}=T(q_n).$$
+
+D is a diffusion coefficient; J is the local objective. Fractality must be demonstrated, not inferred from iteration. For the Hypercycle Codex, a periodic solution satisfies $q(t+P)=q(t)$. The Ontological Engine, Meta-Cosmos, Omni-Cosmos, Omni-Archive and Omni-Genesis can share state, transition, provenance and initialization layers: $q_0\mapsto T(q_0)\mapsto T^2(q_0)$. First Light/New-Cosmos denotes initialization, not a physical creation claim.
+
+### Golden-Mean Update, Corruption/Repair and HNS–AL fusion
+
+Recovered golden band: $L=1/\phi$, $U=\phi$, target 1. Proposed update for scalar intensity x:
+
+$$G_\eta(x)=x-\eta(x-1),\quad 0<\eta<1.$$
+$$R(x)=\min(U,\max(L,x)).$$
+$$x_{n+1}=R(G_\eta(x_n)).$$
+
+For x0=2 and eta=1/2, x1=1.5, x2=1.25, x3=1.125. The unclipped error halves each step. R is idempotent. This can represent the proposed Golden-Mean Update and Collapse/Repair glyph dual; symbols G and R are editorial placeholders. Fusion Glyph = composition R∘G. HNS–AL Manifold combines the previously described HSN vector and authority/liberation state with objective J. Truth–Ethics Omni-Archive records input, context, scores, residuals and verification results. Seal-Script and hypercycle glyph designs are named research artifacts, not recovered images.
+
+### Hume, Dawkins, and epistemic checks
+
+Proposed translations: $P(H|E)=P(E|H)P(H)/P(E)$ for evidence-conditioned inference, and $p_i'=p_i f_i/\sum_j p_j f_j$ for selection with nonnegative fitness f. Neither supplies facts without observations. A context/evidence score can be $h=\sum_i w_i e_i/\sum_i w_i$; consistency residual $r=\|F(q)\|$; intensity $n=\|q\|^2$. A combined decision rule may require r below a declared tolerance and evidence sufficient before outputting a conclusion. This extends Smith's HSN concept, not a proof of philosophical truth.
+
+### Ayn Rand economic translation (proposed)
+
+Let U_i be a specified utility function, p prices, b_i budget and x_i chosen allocation. Model individual choice as $\max U_i(x_i)$ subject to $p\cdot x_i\le b_i$. A proposed voluntary exchange condition is $\Delta U_i\ge0$ for all participating agents. Phase-dependent values can use the value cycle in Part III. These assumptions do not establish that a given actual market or policy is ethical. Smith's sociology question remains an open research question.
+
+### Darby School, Confucius, Murphy and Peter Tosh translations
+
+Use a claim ledger with premises P, conclusion C and verification flag v. A valid deduction requires $P\models C$; an unsupported claim is not made true by a score. Reciprocity toy condition: $B_{ij}=B_{ji}$ for an explicitly defined exchange variable. Murphy-style risk: with independent failure probabilities p_i, $P(\text{at least one failure})=1-\prod_i(1-p_i)$. Smith's perspective observation can use different utility functions U_i on one event. Peter Tosh equilibrium model: $\sum_i\mathbf F_i=0$ for force balance; aggregation and chemical bonding require separate physical models. No named cultural figure is asserted to have derived these equations.
+
+## Hyperreals, infinity and the Hyperreal Tail Codex
+
+For an infinite positive hyperinteger H, $\varepsilon=1/H$ is infinitesimal. For suitable differentiable f,
+
+$$f'(x)=\operatorname{st}((f(x+\varepsilon)-f(x))/\varepsilon).$$
+
+Example f(x)=x² gives standard part of 2x+epsilon, hence 2x. Smith's recovered energy expression gives $\operatorname{st}(\alpha/H)=0$ for finite alpha. The Hyperreal Tail Codex, ∞0th+ Digit Structure, π–Liberation Cosmogram and π–Omni-Genesis Paradox Engine can use a truncation residual:
+
+$$d_n=\pi-10^{-n}\lfloor10^n\pi\rfloor,\quad 0\le d_n<10^{-n}.$$
+
+At infinite H this is infinitesimal in a suitable hyperreal extension. Smith's screenshot notation $\pi=G_{AL}(3)=\mathrm{st}(\pi)+d_\infty$ is preserved; standard part of ordinary pi is pi, so its nonzero tail would require a different hyperreal input. Decimal truncations approach pi, not 4. Zero-Omega notation and GAL operator domains remain unspecified.
+
+Ramanujan-style expression: $N=e^{\pi\sqrt{163}}$, nearest integer m, residual $\delta=N-m$. A hyperreal extension retains the standard nonzero residual; it does not make N an integer. The screenshot's distinct power $(\pi\sqrt{163})^{1/(\pi\sqrt{163})}$ must not be identified with e. As a chaos-diagram candidate, $x_{n+1}=r x_n(1-x_n)$ can be studied at hyperfinite index H without assuming a unique standard-part limit.
+
+## Pulse-spectrum and safe compression
+
+Proposed spectral realization for samples s_n:
+
+$$S_k=\sum_{n=0}^{N-1}s_n e^{-2\pi i kn/N},\quad s_n=N^{-1}\sum_{k=0}^{N-1}S_k e^{2\pi i kn/N}.$$
+$$E=\sum_n|s_n|^2=N^{-1}\sum_k|S_k|^2.$$
+
+Define compression C and decoder D. A safe-compression condition for declared tolerance tau is $\|D(C(s))-s\|\le\tau$. Exact lossless reconstruction requires tau=0. Arbitrary inputs cannot all be compressed to shorter distinct codewords. A spectral firewall can be a projection $P_B$ onto allowed bins; $P_B^2=P_B$. Dropping other bins is generally lossy. A nonlinear pulse interaction example is $s_{n+1}=a s_n+b s_n^2$; stability must be assessed at fixed points using |a+2bs*|<1.
+
+Accumulator Monad candidate: the writer monad $T(X)=X\times M$, where (M,⊕,0) is a monoid; unit $(x,0)$, multiplication $((x,a),b)\mapsto(x,a\oplus b)$. Associativity and identity follow from monoid laws. A coalgebraic unfolding has map $c:X\to A\times X$, giving output and next state. A safe substructure must be closed under unit and multiplication; the projection alone is not proof of a monad. These are editorial mathematical realizations of the requested architecture.
+
+## Eldritch mathematical candidate operators
+
+Let $z\in S^1$, define a warp $W(z)=e^{i(\theta+a\sin\theta)}$ at z=e^{iθ}. For |a|<1 the angular derivative is positive. Quad-phase dynamics can use $z_{n+1}=iz_n$, giving $z_{n+4}=z_n$. Collapse toy map $C_\gamma(\theta)=(1-\gamma)\theta$ on a chosen principal-angle interval, 0<gamma<1, converges to 0. This is not quantum measurement. Define human-scale projection P_H, fungus-sector projection P_F and cosmic-indifference score $I=\|(I-P_H)s\|^2/\|s\|^2$ for nonzero s and orthogonal P_H. Fungus score $\|P_Fs\|^2/\|s\|^2$ measures a model-defined spectral sector, not biological mass. Non-Euclidean pulse geometry may use metric g on a manifold; curvature depends on g. For functorial towers use composable maps $X_0\to X_1\to\cdots$; tensor systems use $V\otimes W$; homotopy uses continuous maps $H:X\times[0,1]\to Y$. Fixed-point theorem conditions must be stated, e.g. contraction constant k<1 on a complete metric space. Entropy $-\sum p_i\ln p_i$ for normalized probabilities. An Eldritch language can have grammar and semantics; a paraconsistent logic can track positive and negative evidence separately rather than infer every statement from a contradiction. Ethics, identity, dreams, sociology and consciousness models require explicit observables; mathematical labels alone do not demonstrate physical or psychological effects.
+
+## ZCMS v3.0 Cosmophysics and v4.0 Quantum Gravity
+
+Recovered version names from June 4. The following conventional reference equations are included for comparison; proposed ZCMS extensions require separate derivation:
+
+$$E=mc^2,\quad E=\hbar\omega,\quad p=\hbar k.$$
+$$G_{\mu\nu}+\Lambda g_{\mu\nu}=8\pi G T_{\mu\nu}/c^4.$$
+$$S_{BH}=k_B A c^3/(4G\hbar).$$
+$$\ell_P=\sqrt{\hbar G/c^3}.$$
+
+Quantum gravity remains an open research area (MIT Physics, https://physics.mit.edu/research-areas/quantum-gravity-and-field-theory/ ; black hole entropy reference https://physics.mit.edu/wp-content/uploads/2024/10/PhysicsAtMIT_2024_Harlow_Feature.pdf). These equations do not establish a new unified theory.
+
+Candidate quantum phase dynamics: $R_z(\theta)=\mathrm{diag}(e^{-i\theta/2},e^{i\theta/2})$; applied to $(|0\rangle+|1\rangle)/\sqrt2$ it produces relative phase theta. A lattice toy Hamiltonian $H=-J\sum_i Z_i Z_{i+1}$ uses Pauli Z operators, not the scalar Zero Circle Z. Gauge transformation candidate $\psi\mapsto e^{iq\chi/\hbar}\psi$ and $A_\mu\mapsto A_\mu+\partial_\mu\chi$ with covariant derivative $D_\mu=\partial_\mu-iqA_\mu/\hbar$. String-inspired dimensional extension: coordinate fields $X^\mu(\sigma,\tau)$ on a worldsheet; no original ZCMS string action recovered. Particle taxonomy is a proposed classification, not a discovered spectrum. A computational system described as Turing-beyond requires an actual model and proof; naming it does not establish hypercomputation.
+
+## Seven phases, calendar, relativity and geometry
+
+An equal-partition candidate (original label list unavailable): $\theta_k=2\pi k/7$, k=0,...,6. Quads use $2\pi k/4$. Circular time for period P is $\theta(t)=2\pi(t\bmod P)/P$. For 24-hour P, 6 hours gives pi/2; 12-hour display is obtained modulo 12 with AM/PM tracked separately. For an epoch day d0 and integer day d, week index=floor((d-d0)/W), weekday=(d-d0) mod W for W=7 or 10. A phase clock is not itself a relativistic clock; standard inertial time dilation is $\Delta t=\Delta\tau/\sqrt{1-v^2/c^2}$ for |v|<c. Space-calendar synchronization requires a reference frame.
+
+A candidate twisted surface beyond the recovered Möbius strip is ordinary torus $x=(R+r\cos v)\cos u$, $y=(R+r\cos v)\sin u$, $z=r\sin v$; a phase-dependent v change can parameterize twisting but does not establish a different topology. Circular music can map pitch class k to $2\pi k/12$; symbolic rotations and reflections act by $z\mapsto e^{i\alpha}z$ and $z\mapsto\bar z$. Architecture and visualization use geometric constraints; ritual/lore is symbolic rather than physical law.
+
+## Tama, Pikmin, MEST and hidden-pair mathematics
+
+Recovered requests: MEST Breakdown, Tama Quantitative Breakdown, Pikmin correction only when ordinary math provides no explanation, Meacham and Antichrist Separate Math, plug variables before reduction, nonzero root solver and printer-head graphing. Original complete algorithms not recovered. Candidate safe implementation uses ordinary algebra first, reports domains, and never forces a root.
+
+For x=f(x,y), y=g(x,y), define $F=(f-x,g-y)^T$. Newton iteration: $q_{n+1}=q_n-J_F(q_n)^{-1}F(q_n)$ when the Jacobian is invertible. Verify residual and excluded denominators. A nonzero-root policy excludes zero only if explicitly specified; no-root and many-root cases must remain possible. The Meacham relation with positive variables implies x=y. For y=39x², imposing x=y gives x=1/39, y=1/39, excluding zero because the original ratios are undefined there. For y=x²−3x+2, imposing x=y yields x²−4x+2=0, roots $2\pm\sqrt2$, both positive. These are worked examples from recovered requests with newly verified algebra.
+
+Tama printer-head graphing: sample x_n, evaluate y_n=f(x_n), move horizontally then vertically and mark (x_n,y_n); optional connecting segment $q(t)=(1-t)q_n+tq_{n+1}$, 0≤t≤1. This is a rendering convention. Pikmin corrections should be separate labeled hypotheses rather than overriding correct algebra. MEST variables and original operator rules are still unavailable; no invented historical MEST formula is claimed. For 7-8-9 representation, 420=(7−(9−8))×70 is the recovered example; an expression using only allowed digits is $(7-(9-8))\times7\times(9+9-8)$.
+
+## Recovered source notes and status
+
+- June 5 Authority–Liberation, golden mean, Hume, Dawkins, Aristotle, HNS–AL and Hyperreal Tail: turn6search106, https://m365.cloud.microsoft/chat/conversation/19:82MU6xTY9WvDmq2UHx3qDCf5O0LGXM81nU7S623cbRc1@thread.v2.
+- ZCMS versions: turn6search107; hyperreal chaos and Ramanujan: turn6search108, turn6search109.
+- Tama/Pikmin plotting: turn6search102; hidden pairs: turn6search103; Tama example: turn6search104; MEST: turn6search105.
+- Current notebook sources: turn8search65–turn8search84. The mathematical visual transcriptions are indexed in Part I.
+- Every system in the preceding completeness audit now has a substantive section or an explicit research specification. Original unavailable equations are not represented as recovered. Newly developed models are labeled as proposals; they need independent testing. Full historical chapter text, source code and all past derivations cannot be certified as exhaustively recovered from available excerpts.
+
+
+# Part V — Collapse mathematics, radical outcomes and mirror calculus
+
+This extension preserves the preceding wiki and develops additional mathematical material. Recovered names and questions are attributed to Max C. Smith; new definitions and derivations are labeled as editorial extensions. The word collapse has several distinct meanings below, not a single universal arithmetic operation.
+
+## V.1 — Collapse taxonomy and number domains
+
+| Operation | Formula | Information lost or retained |
+|---|---|---|
+| Cancellation | $x-x=0$ | Original operands not recoverable from result |
+| Inversion | $M(x)=-x$ | Reversible, $M^2=I$ |
+| Reciprocal | $R(x)=1/x$ | Reversible for nonzero x |
+| Magnitude | $A(x)=|x|$ | Sign or complex phase lost |
+| Squaring | $Q(x)=x^2$ | Opposite signs merged |
+| Modular collapse | $C_P(x)=x-P\lfloor x/P\rfloor$ | Integer cycle count lost |
+| Phase collapse | $Z_P(x)=e^{2\pi ix/P}$ | Same equivalence classes as modulo P |
+| Limit collapse | $C_n(x)=q^nx$, $|q|<1$ | Limit is zero; finite nonzero factor reversible |
+| Projection | $P^2=P$ | Kernel component discarded |
+| Standard part | $\operatorname{st}(x)$ | Infinitesimal difference discarded for finite hyperreals |
+| Quantum measurement | $P_j\psi/\|P_j\psi\|$ | Conditional state change, not deterministic arithmetic |
+
+Number domains must be specified: natural integers, signed integers, rationals, real numbers, complex numbers, modular residue classes, hyperreals and extended reals have different valid operations. In particular a nonzero complex number cannot become exactly zero by multiplication by another nonzero complex number. Multiplication by zero is irreversible; division by zero is undefined in ordinary fields. A limit of nonzero numbers can nevertheless be zero.
+
+## V.2 — ZC Inversion, Offset, Total and unified Collapse
+
+The recovered notes name ZC_Inversion, ZC_Offset, ZC_Total and ZC_Collapse, and use f(x)=-y. Here is a proposed precise interpretation, not a recovered implementation. For real a,b define
+
+$$I(a)=-a,\quad O(a,b)=a-b,\quad T(a,b)=a+b.$$
+
+For the input pair (a,b), offset cancellation occurs if a=b, total cancellation if a=-b. Both occur only at a=b=0. A unified classifier may return BOTH, OFFSET, TOTAL or NONE according to exact equality; numerical code can use a declared tolerance. A separate inversion output is -a. Do not confuse inversion with cancellation, or the additive inverse with the reciprocal.
+
+For a=7,b=7: offset=0,total=14. For a=7,b=-7: offset=14,total=0. For a=0,b=0: both vanish. For a=7,b=3: neither vanishes. For f(x)=-y, the graph of y is reflection of f across the horizontal axis; slope y'=-f'.
+
+### Contraction, finite termination and branching
+
+For target c, $x_{n+1}=c+q(x_n-c)$ gives $x_n=c+q^n(x_0-c)$. With q=1/2,c=0,x0=16 the successive values 16,8,4,2,1,1/2 never become exactly zero at finite n. With q=-1/2 the sign alternates; with q=0 the collapse is exact in one step; with |q|>1 it diverges unless x0=c. For complex q the trajectory can spiral. An explicit threshold map $T_\epsilon(x)=0$ if |x|≤epsilon and x otherwise is a distinct lossy operation. Do not replace exact zero with a numerical threshold without recording it.
+
+For iterative radicals $x_{n+1}=\sqrt{x_n}$ and x0>0, $x_n=x_0^{2^{-n}}\to1$, not 0. For x0=0 the sequence stays 0. For repeated squaring, $x_n=x_0^{2^n}$ tends to 0 for |x0|<1 and grows in magnitude for |x0|>1. On the unit circle it doubles phase and need not converge. For negative real starts the first square is nonnegative. These cases clarify the difference between radical collapse, zero collapse and unity collapse.
+
+## V.3 — Seven indeterminate limit forms and infinity outcomes
+
+In ordinary real analysis infinity is not a field element. The notebook's $\infty\cdot|x|=\infty\cdot0$ and Smith's $\infty[x]=0_\infty$ are preserved as proposed notation, not standard arithmetic laws. Examples as n→∞:
+
+| Form | Example A | Limit A | Example B | Limit B |
+|---|---|---|---|---|
+| 0/0 | $(1/n)/(1/n)$ | 1 | $(1/n^2)/(1/n)$ | 0 |
+| infinity/infinity | $n/n$ | 1 | $n^2/n$ | infinity |
+| 0 times infinity | $n/n^2$ | 0 | $n(1/n)$ | 1 |
+| infinity minus infinity | $(n+2)-n$ | 2 | $2n-n$ | infinity |
+| 0^0 | $(1/n)^{1/n}$ | 1 | $(e^{-n})^{1/n}$ | $e^{-1}$ |
+| 1^infinity | $(1+1/n)^n$ | e | $(1+2/n)^n$ | $e^2$ |
+| infinity^0 | $n^{1/n}$ | 1 | $(e^n)^{1/n}$ | e |
+
+Also $n(1/\sqrt n)=\sqrt n\to\infty$, so 0 times infinity can diverge. For fixed real x, $n|x|\to0$ exactly if x=0; for x depending on n the rate matters. For fixed α and hyperinteger H, $\alpha/H$ has standard part zero but need not equal zero. The standard part map is not an operation for infinite-magnitude hyperreals.
+
+## V.4 — Radical arithmetic and all root outcomes
+
+For real x, $\sqrt{x^2}=|x|$, not always x. Even real roots require nonnegative radicand, odd real roots allow negative radicand. In complex arithmetic z=r exp(iθ), r>0, the n roots of z are
+
+$$w_k=r^{1/n}\exp(i(\theta+2\pi k)/n),\quad k=0,\dots,n-1.$$
+
+Each satisfies $w_k^n=z$. For z=0 there is one distinct root, 0, of multiplicity n. A principal value chooses one argument convention; all roots require all branches. See NIST DLMF §4.2, https://dlmf.nist.gov/4.2.E20 and §4.8, https://dlmf.nist.gov/4.8.E1.
+
+| Radicand | Square-root set | Cube-root set |
+|---|---|---|
+| 0 | {0} | {0} |
+| 1 | {1,-1} | $\{1,e^{2\pi i/3},e^{4\pi i/3}\}$ |
+| -1 | {i,-i} | $\{-1,e^{i\pi/3},e^{-i\pi/3}\}$ |
+| 4 | {2,-2} | $\{4^{1/3}e^{2\pi ik/3}:k=0,1,2\}$ |
+| -4 | {2i,-2i} | $\{4^{1/3}e^{i(\pi+2\pi k)/3}:k=0,1,2\}$ |
+| i | $\{\pm(1+i)/\sqrt2\}$ | $\{e^{i(\pi/2+2\pi k)/3}:k=0,1,2\}$ |
+
+Fourth roots of 1 are 1,i,-1,-i. These match four equally spaced Zero Circle phases; seventh roots give seven phases. More generally $z^n=1$ defines a cyclic group of roots of unity, and the map $z\mapsto z^n$ collapses n different unit-circle phases to one image. Their sum is zero for n>1 by the geometric-series identity. The product is $(-1)^{n+1}$.
+
+Radical identities require domains: $\sqrt{ab}=\sqrt a\sqrt b$ for nonnegative real a,b; not generally for principal complex values, because a=b=-1 gives 1 on the left and -1 on the right. Rationalization: $1/(\sqrt a+\sqrt b)=(\sqrt a-\sqrt b)/(a-b)$ when both denominators are nonzero and the displayed roots are consistently chosen. Nested radical $\sqrt{a+2\sqrt b}=\sqrt u+\sqrt v$ for u,v≥0 if u+v=a,uv=b. Thus $\sqrt{5+2\sqrt6}=\sqrt3+\sqrt2$. For repeated nested root $r=\sqrt{a+r}$ with a≥0, the positive fixed point is $(1+\sqrt{1+4a})/2$; convergence depends on starting value. For a=0 zero is also a fixed point.
+
+### Radical equation elimination and spurious outcomes
+
+Example $\sqrt{x+6}=x$: require x≥0, square to x²−x−6=0, candidates 3 and -2; only 3 satisfies the original. General elimination may add roots, so check each candidate with original branches and denominator exclusions. See OpenStax, https://openstax.org/books/intermediate-algebra-2e/pages/8-6-solve-radical-equations.
+
+## V.5 — Complete Meacham radical branch analysis
+
+Recovered original equation (also visible in screenshot turn9search97):
+
+$$\frac{x\sqrt{-y}}{y\sqrt{-x}}=\frac{-y\sqrt x}{-x\sqrt y}.$$
+
+Set A²=x, B²=y, C²=-x, D²=-y, with x,y nonzero. Cross-multiply before squaring:
+
+$$x^2BD=y^2AC.$$
+
+Squaring gives $-x^4y^2=-y^4x^2$, hence $x^2=y^2$, so candidates y=x or y=-x. This is a necessary condition, not sufficient for fixed root choices.
+
+For principal roots and x=y≠0, both sides equal 1. For y=-x with consistent principal roots, let A=√x, B=√(-x); then C=B,D=A. Left side=-A/B and right side=-A/B, so this branch also holds. Thus for nonzero complex x,y with principal values assigned consistently, the exact solution set is y=±x. This extends the earlier positive-only result x=y. For all independently signed root choices, write A=s_A A0, B=s_B B0, C=s_C C0, D=s_D D0 where s in {±1}. On either candidate branch, equality holds exactly if $s_Bs_D=s_As_C$. Eight of sixteen sign choices satisfy it for each candidate pair. If repeated occurrences of the same radicand are required to use the same branch, not all sixteen choices are independent. Zero inputs are excluded in the original equation even if the polynomial candidate includes them.
+
+| x | y | Principal left | Principal right | Outcome |
+|---:|---:|---|---|---|
+| 4 | 4 | 1 | 1 | Equal branch |
+| -4 | -4 | 1 | 1 | Equal branch |
+| 4 | -4 | i | i | Opposite branch |
+| -4 | 4 | -i | -i | Opposite branch |
+| 4 | 9 | 2/3 | 3/2 | Not a solution |
+| 0 | 0 | Undefined | Undefined | Excluded |
+
+Geometric solution: two lines with slopes +1 and -1, excluding origin; complex versions are two complex lines. For x(t)=x0 exp(λt), y(t)=±x(t) gives mirrored exponential trajectories. Constraint differentiation yields $2yy'=2xx'$, hence y'=±x' on each nonzero branch. The branches cannot meet without passing through excluded origin. The algebraic closure contains the origin; the original radical domain does not.
+
+### General nth-root Meacham extension (new)
+
+For n≥2 replace every square root by an nth root. Cross-multiplication remains $x^2BD=y^2AC$. Raising to nth power yields $x^{2n}y^2=y^{2n}x^2$, hence $(x/y)^{2n-2}=1$. There are 2n−2 candidate relative phases. For independent root choices the residual ratio of cross-products is an nth root of unity whenever the candidate holds, so one can choose a root branch to enforce equality. Fixed principal branches need separate verification. n=2 recovers ±1; n=3 permits candidates ±1,±i. This connects radical outcomes to Zero Circle phase partitions without assuming all candidates pass a fixed-branch test.
+
+### Hidden-pair examples with both branches
+
+For y=39x², impose y=±x: positive branch x=y=1/39; opposite branch x=-1/39,y=1/39. Origin excluded. For y=55A²,x=A (a separate illustrative assignment), candidate pairs follow the same rule; Smith's actual recovered assignment x=55A²,y=A yields A=±1/55 with x=1/55,y=±1/55. For y=x²−3x+2, y=x produces x=2±√2; y=-x produces x=1±i, y=−1∓i. All nonzero candidates satisfy the original radical relation under consistent principal roots. For y=x with no other constraint, infinitely many pairs remain. The formula cannot identify a unique coordinate from a single underdetermined equation.
+
+## V.6 — New Infinity, π Eternity and parallel-number overlap
+
+Recovered December 15 user proposal compares π with New Infinity = 0.14159265358979323846264338327950288419716939937510... . This equals π−3 exactly when the decimals continue identically. Their difference collapses to 3 and the fractional parts coincide; it is not a digit after the last digit of π. The ordinary decimal expansion has no last digit. A hyperinteger H can index a digit in a chosen nonstandard extension, but no particular digit is determined solely by saying H is infinite.
+
+For decimal truncation n, $X_n=\lfloor10^n\pi\rfloor/10^n$, $Y_n=X_n-3$. Then $X_n-Y_n=3$, $Y_n=X_n-3$, and slope between distinct n values is 1. For phases with period P, equality iff 3/P is an integer; P=1 or 3 works, P=7 does not. Meacham equality does not hold for these positive distinct values, but a translated constraint Meacham(X_n−3,Y_n) does whenever Y_n>0. Do not silently translate variables in the original equation. The digit at position n≥1 is $d_n=\lfloor10^n\pi\rfloor-10\lfloor10^{n-1}\pi\rfloor$. This indexes ordinary digits, not post-infinity digits.
+
+### Verified first 50 parallel fractional digits
+
+| Position | π digit | π−3 digit | Difference |
+|---:|---:|---:|---:|
+| 1 | 1 | 1 | 0 |
+| 2 | 4 | 4 | 0 |
+| 3 | 1 | 1 | 0 |
+| 4 | 5 | 5 | 0 |
+| 5 | 9 | 9 | 0 |
+| 6 | 2 | 2 | 0 |
+| 7 | 6 | 6 | 0 |
+| 8 | 5 | 5 | 0 |
+| 9 | 3 | 3 | 0 |
+| 10 | 5 | 5 | 0 |
+| 11 | 8 | 8 | 0 |
+| 12 | 9 | 9 | 0 |
+| 13 | 7 | 7 | 0 |
+| 14 | 9 | 9 | 0 |
+| 15 | 3 | 3 | 0 |
+| 16 | 2 | 2 | 0 |
+| 17 | 3 | 3 | 0 |
+| 18 | 8 | 8 | 0 |
+| 19 | 4 | 4 | 0 |
+| 20 | 6 | 6 | 0 |
+| 21 | 2 | 2 | 0 |
+| 22 | 6 | 6 | 0 |
+| 23 | 4 | 4 | 0 |
+| 24 | 3 | 3 | 0 |
+| 25 | 3 | 3 | 0 |
+| 26 | 8 | 8 | 0 |
+| 27 | 3 | 3 | 0 |
+| 28 | 2 | 2 | 0 |
+| 29 | 7 | 7 | 0 |
+| 30 | 9 | 9 | 0 |
+| 31 | 5 | 5 | 0 |
+| 32 | 0 | 0 | 0 |
+| 33 | 2 | 2 | 0 |
+| 34 | 8 | 8 | 0 |
+| 35 | 8 | 8 | 0 |
+| 36 | 4 | 4 | 0 |
+| 37 | 1 | 1 | 0 |
+| 38 | 9 | 9 | 0 |
+| 39 | 7 | 7 | 0 |
+| 40 | 1 | 1 | 0 |
+| 41 | 6 | 6 | 0 |
+| 42 | 9 | 9 | 0 |
+| 43 | 3 | 3 | 0 |
+| 44 | 9 | 9 | 0 |
+| 45 | 9 | 9 | 0 |
+| 46 | 3 | 3 | 0 |
+| 47 | 7 | 7 | 0 |
+| 48 | 5 | 5 | 0 |
+| 49 | 1 | 1 | 0 |
+| 50 | 0 | 0 | 0 |
+
+
+### Ramanujan exponential and radical distinction
+
+The screenshot turn9search83 gives $y=(\pi\sqrt{163})^{1/(\pi\sqrt{163})}$; turn9search97 instead uses $x=e^{\pi\sqrt{163}}$ and $e=x^{1/(\pi\sqrt{163})}$. Setting t=π√163, the first is $e^{\ln(t)/t}$, the second is $(e^t)^{1/t}=e$. They are not equal. Numerical verification (high precision):
+
+- Exponential near-integer: 262537412640768743.99999999999925007259719818568887935385633733699.
+- First radical expression: 1.09640750158079114424165756707.
+- Distance to nearest integer: 7.49927402801814311120646143663e-13.
+
+
+## V.7 — Novel Quantitative Formula, Tama/Frullani mirror calculus
+
+Recovered June 18 discussion names Novel Quantitative Formula, f(x)=-y, mirror operator M[f]=-f, Meacham Quantitative Formula, Frullani-style identities and mirrored complex trajectories. The complete original Novel equation was not recovered. The following constitutes a precise extension.
+
+M is linear, $M^2=I$, and $M[f+g]=Mf+Mg$. Derivative commutes with M: $(Mf)'=-f'=M[f']$. For definite integrals $\int_a^b Mf=-\int_a^b f$. Indefinite integrals retain arbitrary constants. Products obey $(Mf)(Mg)=fg$, while $M[fg]=-fg$; M is not a multiplicative algebra homomorphism. Quotients of two mirrored functions are unchanged wherever denominator nonzero. Chain rule: $(M[f\circ g])'=-f'(g)g'$; reflecting both functions gives derivative $f'(-g)g'$ rather than automatically the original. Integration by parts mirrors consistently: $\int (Mu)v'=-(uv-\int u'v)$, with constants understood. For a linear homogeneous ODE L[f]=0, L[Mf]=0; for L[f]=h, L[Mf]=-h. Example damped oscillator $f''+2\gamma f'+\omega_0^2 f=0$ maps to its negative solution and phase-space reflection $(f,f')\mapsto(-f,-f')$. Nonlinear equations require independent symmetry checks.
+
+Frullani: for a,b>0 and continuous f with finite endpoint limits,
+
+$$I_f(a,b)=\int_0^\infty\frac{f(ax)-f(bx)}x\,dx=(f(0^+)-f(\infty))\ln(b/a).$$
+
+Proof: integrate on [δ,R], substitute u=ax and u=bx; the difference equals the integral of f(u)/u on [aδ,bδ] minus the integral on [aR,bR] (oriented bounds). Endpoint limits yield the displayed identity. This avoids subtracting separately divergent improper integrals. Mirror property $I_{Mf}=-I_f$, swap property $I_f(b,a)=-I_f(a,b)$, both together leave the value unchanged. For f=e^{-x}, a=1,b=2, result ln2; mirror gives -ln2; a=b gives zero. Source: G.J.O. Jameson, https://www.maths.lancs.ac.uk/jameson/frullani.pdf ; https://mathworld.wolfram.com/FrullanisIntegral.html.
+
+## V.8 — Modular, totient and residue collapse beyond basic 420 reduction
+
+For x integer, Euler totient $\varphi(n)=n\prod_{p\mid n}(1-1/p)$ counts units. The parity proof for n≥3 pairs a with n−a; no fixed point among units when n≥3. For n=1,2 totient is 1. For n=420=4·3·5·7, totient=2·2·4·6=96. Modular square roots of one are reconstructed from independent ±1 choices in mod 4,3,5,7. The four CRT basis coefficients already in the wiki are idempotents modulo 420. Cross-products of distinct coefficients vanish modulo 420; their sum equals 1 modulo 420. The full list of self-inverse units is:
+
+1, 29, 41, 71, 139, 169, 181, 209, 211, 239, 251, 281, 349, 379, 391, 419.
+
+Each is verified by squaring modulo 420. These are sixteen distinct outcomes, not simply ±1. Mapping z→z² collapses different residue classes to the same result. For nonunits x or y, modular division may be undefined even when the congruence ax=b has solutions. A linear congruence ax≡b mod m has solutions iff gcd(a,m) divides b; if solvable there are gcd(a,m) distinct residues. Example 6x≡12 mod 420 gives x≡2 mod70, six residue outcomes. This is distinct from solving a real-valued ratio.
+
+## V.9 — Matrix, differential, spectral and information collapse
+
+For a matrix A, the solution set of Ax=b is x0+ker A if consistent. Rank-nullity: dim ker A + rank A = dim domain. A=[[1,1],[1,1]] maps (1,-1) to (0,0) without each input being zero. Its eigenvalues are 2 and 0. Projection P=A/2 gives P²=P. A singular value decomposition A=UΣV* identifies directions discarded when singular values equal zero; truncating small nonzero singular values is approximate collapse. This connects hidden-pair ambiguity and spectral compression.
+
+For finite probability distribution p, deterministic many-to-one map C produces $q_j=\sum_{i:C(i)=j}p_i$. Shannon entropy $H(p)=-\sum p_i\log_2p_i$ satisfies H(q)≤H(p); the lost conditional information cannot be reconstructed without more data. Example equiprobable four phases projected to two equiprobable classes loses one bit. Quantum phase cancellation is different: amplitude addition can interfere, with $|a+b|^2=|a|^2+|b|^2+2\Re(a\bar b)$. Opposite equal amplitudes cancel, but measurement probabilities must be computed from normalized state. A quantum density operator evolves under measurement or a specified channel; it is not identical to a numerical threshold map.
+
+### Philosophical translation of collapse (proposed models)
+
+- Heidegger: retain context lost by projection as metadata; an observation is not the whole state.
+- Spinoza: a constraint-preserving update tests invariants I(Tx)=I(x), not an assertion of universal determinism.
+- Nietzsche: intensity can be |x| or energy norm; sign collapse removes direction, not value in an ethical sense.
+- Aristotle: contraction toward a contextual mean rather than automatic zero.
+- Ayn Rand: distinguish individual utilities before aggregation; identical totals need not imply identical benefits.
+- Lovecraft: projected human-scale observation leaves invisible kernel components; this is a mathematical analogy, not proof of hidden entities.
+- Max C. Smith: equal outcomes can emerge from distinct phases or radicals. Preserve the preimage and branch labels to distinguish them.
+
+## V.10 — Verification and implementation contract
+
+The following code implements exact modular collapse and principal-complex Meacham residuals, and enumerates complex roots. It does not guess missing variables or treat undefined as zero.
+
+```python
+import cmath
+import math
+
+def collapse_mod(x, period):
+    if period <= 0:
+        raise ValueError('Positive period required')
+    return x % period
+
+def roots(z, n):
+    if not isinstance(n, int) or n < 1:
+        raise ValueError('Positive integer index required')
+    if z == 0:
+        return [0j]
+    r, theta = cmath.polar(z)
+    return [cmath.rect(r**(1/n), (theta+2*math.pi*k)/n)
+            for k in range(n)]
+
+def meacham(x, y):
+    x, y = complex(x), complex(y)
+    if x == 0 or y == 0:
+        raise ValueError('Zero is outside original domain')
+    # Normalize signed zero for consistent principal square roots.
+    def root(z):
+        return cmath.sqrt(complex(z.real, 0.0 if z.imag == 0 else z.imag))
+    left = (x/y)*(root(-y)/root(-x))
+    right = (y/x)*(root(x)/root(y))
+    return left, right, abs(left-right)
+```
+
+Use domain and branch metadata, exact arithmetic for integers and CRT, high precision for near-integers, and residual tolerances only for numerical comparisons. The complete historical MEST and Pikmin algorithms remain unavailable; the above gives explicit mathematical alternatives, not invented source reconstructions.
+
+## V.11 — Source register and scope
+
+- Zero Circle Mathematics — Full System Guide (turn9search78); uploaded mathematical visualizations briefing (turn9search79); all-source briefing (turn9search81).
+- Original radical expression and exponential screenshot: turn9search83, turn9search97; GAL: turn9search89; totient: turn9search95, turn9search96; elementary example: turn9search94.
+- Novel, mirror, Meacham and Frullani discussion, June 18 2026 (turn9search128): https://m365.cloud.microsoft/chat/conversation/19:CawBgYlTOTkckhjVGfnvz-QTmbPUqyBQXe7b-_2HfLc1@thread.v2.
+- Pi Eternity and New Infinity discussion, December 15 2026 (turn9search120): https://m365.cloud.microsoft/chat/conversation/19:yDdW9o2SyDnJ4rjG3dCBAYQWJlC6GB7uH5mxLzWlQYs1@thread.v2.
+- Quantitative systems and 420 reduction (turn9search118, turn9search119); MEST and hidden pair examples (turn9search123, turn9search127); Tama and Pikmin graphing (turn9search122).
+- Standard mathematics references linked inline. All new derivations are editorial and not a claim that the original notebook contained them verbatim. This revision expands the known missing areas; inaccessible historical equations remain gaps.
+
+
+--------------------------------------------------------------------
 # Death Metal Math — Unified Notebook Wiki
 
 A consolidated reference to the retrieved notebook pages and attachments. Custom definitions and speculative interpretations are distinguished from established mathematics. This is a reconstruction, not a byte-for-byte notebook export.
