@@ -3,98 +3,6 @@ Licensed Under Creative Commons No Derivatives Non-Commercial Open-Source
 
 # UPDATED TO INCLUDE ULTIMATE POWER CORRUPTION
 
-FULL ULTIMATE POWER CORRUPTION ENGINE
-
-# UPDATE — Ultimate Power Corruption Engine (UPCE)
-
-**Death Metal Math | Max C. Smith research framework**
-
-Standalone wiki chapter. Contains the formulas previously presented under “Ultimate power corrupts,” with explicit assumptions, derivations and worked examples. This is a proposed mathematical model, not a validated universal law of corruption.
-
-## 1. Authority normalization and concentration
-
-For $n\ge1$ participants, let $w_i$ be the fraction of authority allocated to participant $i$:
-
-$$0\le w_i\le1,\qquad \sum_{i=1}^n w_i=1.$$
-
-$$\boxed{P=\sum_{i=1}^n w_i^2}$$
-
-$$\frac1n\le P\le1.$$
-
-The lower bound follows from Cauchy–Schwarz: $1=(\sum_i w_i)^2\le n\sum_i w_i^2$. The upper bound follows from $w_i^2\le w_i$. Equal allocation gives $P=1/n$; all authority concentrated in one participant gives $P=1$.
-
-## 2. Ultimate power corruption formula
-
-Let $a\in[0,1]$ be an assumed independent-accountability coefficient, with zero denoting no accountability and one denoting complete accountability in this model.
-
-$$\boxed{C=P(1-a)=(1-a)\sum_{i=1}^n w_i^2}$$
-
-$$\frac{1-a}{n}\le C\le1-a.$$
-
-$C$ is a dimensionless model index, not an observed probability. Its derivatives are $\partial C/\partial P=1-a$ and $\partial C/\partial a=-P$ (holding the other input fixed).
-
-| Concentration P | Accountability a | Index C |
-|---:|---:|---:|
-| 1.00 | 0.00 | 1.000 |
-| 1.00 | 0.50 | 0.500 |
-| 1.00 | 0.75 | 0.250 |
-| 0.50 | 0.50 | 0.250 |
-| 0.25 | 0.50 | 0.125 |
-| 0.25 | 1.00 | 0.000 |
-
-## 3. Corruption repair operator
-
-For repair strength $0\le\lambda\le1$, redistribute toward equal authority:
-
-$$\boxed{w_i'=(1-\lambda)w_i+\frac{\lambda}{n}}$$
-
-Normalization is preserved since $\sum_i w_i'=(1-\lambda)+\lambda=1$.
-
-Using $\sum_i(w_i-1/n)=0$:
-
-$$P=\frac1n+\sum_i(w_i-1/n)^2,$$
-
-$$w_i'-1/n=(1-\lambda)(w_i-1/n),$$
-
-$$\boxed{P'=\frac1n+(1-\lambda)^2\left(P-\frac1n\right)}.$$
-
-For fixed accountability, $C'=(1-a)P'$. With constant repair strength repeated for $t$ nonnegative integer steps:
-
-$$w_i(t)=\frac1n+(1-\lambda)^t\left(w_i(0)-\frac1n\right),$$
-$$P_t=\frac1n+(1-\lambda)^{2t}(P_0-1/n),\qquad C_t=(1-a)P_t.$$
-
-These last expressions are direct algebraic extensions. For $\lambda>0$, the limiting concentration is $1/n$ and limiting risk is $(1-a)/n$.
-
-### Worked repair example
-
-Start with $w=(1,0,0,0)$, $n=4$, $a=1/2$, $\lambda=1/2$.
-
-After one step $w'=(5/8,1/8,1/8,1/8)$.
-
-$$P'=25/64+3/64=7/16=0.4375,$$
-$$C'=7/32=0.21875.$$
-
-The second step gives $P''=19/64=0.296875$ and $C''=19/128=0.1484375$.
-
-## 4. Corruption or error amplification
-
-For constant feedback gain $g$ and initial error $E_0$:
-
-$$E_{t+1}=gE_t,$$
-$$\boxed{E_t=E_0g^t}.$$
-
-- $|g|>1$: amplification of nonzero error.
-- $|g|=1$: constant error magnitude.
-- $|g|<1$: contraction toward zero.
-
-Example: $E_0=0.01$, $t=10$. For $g=2$, $E_{10}=10.24$; for $g=1/2$, $E_{10}=0.000009765625$. Negative gains alternate sign. This recurrence is a separate feedback-error model and is not automatically identical to C.
-
-## 5. Philosophy and software interpretation
-
-- “God is dead”: Nietzsche's philosophical account of the loss of inherited authority motivates independent verification, not a mathematical proof about religion.
-- “Ultimate power corrupts”: the user's heading relates to Lord Acton's warning concerning concentrated power and accountability.
-- In software, apply independent tests, reversible state, bounded parameters and preservation of residuals; do not permit optimization to erase evidence of errors.
-
 ## 6. Copyable Python reference implementation
 
 ```python
@@ -1701,6 +1609,100 @@ Death Metal Math interpretation (editorial proposal): a mathematical system must
 The HSN interpretation connects Heidegger's contextual existence to specifying domains, Spinoza's systematic necessity to explicit invariants, and Nietzsche's revaluation to testing and revising models. Aristotle's balance suggests constrained objectives; Ayn Rand's emphasis on reason suggests explicit reasoning; Lovecraft's cosmic indifference suggests that nature does not conform to desired results. These are proposed analogies, not historical equations by these writers. Darby Crash, Peter Tosh and other cultural figures remain in the earlier chapters with their own contexts.
 
 ### Ultimate power corrupts
+
+
+FULL ULTIMATE POWER CORRUPTION ENGINE
+
+# UPDATE — Ultimate Power Corruption Engine (UPCE)
+
+**Death Metal Math | Max C. Smith research framework**
+
+Standalone wiki chapter. Contains the formulas previously presented under “Ultimate power corrupts,” with explicit assumptions, derivations and worked examples. This is a proposed mathematical model, not a validated universal law of corruption.
+
+## 1. Authority normalization and concentration
+
+For $n\ge1$ participants, let $w_i$ be the fraction of authority allocated to participant $i$:
+
+$$0\le w_i\le1,\qquad \sum_{i=1}^n w_i=1.$$
+
+$$\boxed{P=\sum_{i=1}^n w_i^2}$$
+
+$$\frac1n\le P\le1.$$
+
+The lower bound follows from Cauchy–Schwarz: $1=(\sum_i w_i)^2\le n\sum_i w_i^2$. The upper bound follows from $w_i^2\le w_i$. Equal allocation gives $P=1/n$; all authority concentrated in one participant gives $P=1$.
+
+## 2. Ultimate power corruption formula
+
+Let $a\in[0,1]$ be an assumed independent-accountability coefficient, with zero denoting no accountability and one denoting complete accountability in this model.
+
+$$\boxed{C=P(1-a)=(1-a)\sum_{i=1}^n w_i^2}$$
+
+$$\frac{1-a}{n}\le C\le1-a.$$
+
+$C$ is a dimensionless model index, not an observed probability. Its derivatives are $\partial C/\partial P=1-a$ and $\partial C/\partial a=-P$ (holding the other input fixed).
+
+| Concentration P | Accountability a | Index C |
+|---:|---:|---:|
+| 1.00 | 0.00 | 1.000 |
+| 1.00 | 0.50 | 0.500 |
+| 1.00 | 0.75 | 0.250 |
+| 0.50 | 0.50 | 0.250 |
+| 0.25 | 0.50 | 0.125 |
+| 0.25 | 1.00 | 0.000 |
+
+## 3. Corruption repair operator
+
+For repair strength $0\le\lambda\le1$, redistribute toward equal authority:
+
+$$\boxed{w_i'=(1-\lambda)w_i+\frac{\lambda}{n}}$$
+
+Normalization is preserved since $\sum_i w_i'=(1-\lambda)+\lambda=1$.
+
+Using $\sum_i(w_i-1/n)=0$:
+
+$$P=\frac1n+\sum_i(w_i-1/n)^2,$$
+
+$$w_i'-1/n=(1-\lambda)(w_i-1/n),$$
+
+$$\boxed{P'=\frac1n+(1-\lambda)^2\left(P-\frac1n\right)}.$$
+
+For fixed accountability, $C'=(1-a)P'$. With constant repair strength repeated for $t$ nonnegative integer steps:
+
+$$w_i(t)=\frac1n+(1-\lambda)^t\left(w_i(0)-\frac1n\right),$$
+$$P_t=\frac1n+(1-\lambda)^{2t}(P_0-1/n),\qquad C_t=(1-a)P_t.$$
+
+These last expressions are direct algebraic extensions. For $\lambda>0$, the limiting concentration is $1/n$ and limiting risk is $(1-a)/n$.
+
+### Worked repair example
+
+Start with $w=(1,0,0,0)$, $n=4$, $a=1/2$, $\lambda=1/2$.
+
+After one step $w'=(5/8,1/8,1/8,1/8)$.
+
+$$P'=25/64+3/64=7/16=0.4375,$$
+$$C'=7/32=0.21875.$$
+
+The second step gives $P''=19/64=0.296875$ and $C''=19/128=0.1484375$.
+
+## 4. Corruption or error amplification
+
+For constant feedback gain $g$ and initial error $E_0$:
+
+$$E_{t+1}=gE_t,$$
+$$\boxed{E_t=E_0g^t}.$$
+
+- $|g|>1$: amplification of nonzero error.
+- $|g|=1$: constant error magnitude.
+- $|g|<1$: contraction toward zero.
+
+Example: $E_0=0.01$, $t=10$. For $g=2$, $E_{10}=10.24$; for $g=1/2$, $E_{10}=0.000009765625$. Negative gains alternate sign. This recurrence is a separate feedback-error model and is not automatically identical to C.
+
+## 5. Philosophy and software interpretation
+
+- “God is dead”: Nietzsche's philosophical account of the loss of inherited authority motivates independent verification, not a mathematical proof about religion.
+- “Ultimate power corrupts”: the user's heading relates to Lord Acton's warning concerning concentrated power and accountability.
+- In software, apply independent tests, reversible state, bounded parameters and preservation of residuals; do not permit optimization to erase evidence of errors.
+
 
 The user's wording is the heading; Lord Acton's related historical formulation in his 1887 correspondence with Mandell Creighton is that power tends to corrupt and absolute power corrupts absolutely. His concern was consistent moral accountability, not a mathematical law. [Acton correspondence](https://oll.libertyfund.org/titles/acton-acton-creighton-correspondence).
 
