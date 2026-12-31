@@ -2,6 +2,343 @@
 
 Research companion for Max C. Smith | Death Metal Math / Zero Circle Science
 
+**Mirror and Ecto edition:** the original seventeen chapters are retained, with chapter 18 integrating the recovered Ecto and Pressure Chem formula fragments.
+
+## 1. Scope and evidence legend
+
+This wiki brings together introductory nuclear science, the history of occult ideas, Ecto terminology, and Zero Circle mathematical analogies. These are separate disciplines. **Established** means experimentally supported science; **historical** means documented cultural history; **proposed** means a mathematical analogy or research hypothesis; **fiction** means invented narrative. No occult concept is established as a nuclear force. The accessible notebook guide provides phase and hyperfinite mathematics but no dedicated LaVey, Necronomicon or Ecto nuclear theory was recovered. This is a new educational companion, not a verbatim export of missing notes.
+
+## 2. Atomic and nuclear structure [established]
+
+An atom consists of a nucleus and electrons. Protons have positive electric charge, neutrons are neutral, and electrons have negative charge. The atomic nucleus is distinct from a biological cell nucleus. The strong interaction binds nucleons through a residual interaction; electromagnetic repulsion acts between protons. The weak interaction participates in beta decay. Gravity is negligible at the scale of ordinary nuclei.
+
+Nuclide notation: $^{A}_{Z}X$, with $A=Z+N$ and $N=A-Z$. Z is proton number, N neutron number, A mass number, X the chemical symbol. A neutral atom has Z electrons. An isotope has the same Z but a different N. An ion differs in electron count, not necessarily in nuclear composition. Isobars share A; isotones share N. Nuclear isomers have the same Z and N but different nuclear energy states.
+
+### Worked example: carbon
+
+Carbon-12 has 6 protons and 6 neutrons. Carbon-13 has 6 protons and 7 neutrons. Both are stable isotopes of carbon. A neutral carbon atom has 6 electrons. Removing an electron changes the charge, not the element.
+
+## 3. Nuclear energy and transformations [established]
+
+Mass and energy are related by $E=mc^2$. Nuclear binding energy describes the energy associated with the bound nuclear state relative to separated nucleons. Fission is splitting of a nucleus; fusion combines nuclei. Radioactive decay is spontaneous nuclear transformation. These processes are not chemical combustion, and their existence does not imply creation of energy from nothing.
+
+Nuclear power stations use heat from controlled nuclear reactions to produce electricity. Fusion powers stars. Nuclear engineering involves professional safety systems, regulation, waste management and safeguards. This tutorial treats these processes conceptually, not as construction or material-processing instructions.
+
+## 4. Radiation and decay [established]
+
+| Type | Physical meaning |
+|---|---|
+| α | Helium nucleus |
+| β− | Electron emitted in beta decay |
+| β+ | Positron emitted in beta decay |
+| γ | Photon from a nuclear transition |
+| Neutron | Electrically neutral nucleon |
+| X-ray | Photon usually associated with electronic processes or charged-particle acceleration |
+
+Ionizing radiation can remove electrons from atoms. Radiation is not identical to contamination: contamination means radioactive material is present where it is unwanted. Visible light and ordinary radio waves are nonionizing; their behavior must not be confused with nuclear decay.
+
+### Decay mathematics
+
+For an isolated population with a constant decay probability per unit time:
+
+$$N(t)=N_0 e^{-\lambda t},\qquad T_{1/2}=\frac{\ln 2}{\lambda}.$$
+
+The surviving fraction after k half-lives is $2^{-k}$. The mean population is exponential; an individual decay time cannot be predicted by this equation.
+
+### Worked example: normalized model
+
+Start with a dimensionless population fraction of 1. After one half-life it is 1/2; after two it is 1/4; after three it is 1/8. This is a mathematical example, not a calculation of a real source or exposure.
+
+| Half-lives | Surviving fraction |
+|---:|---:|
+| 0 | 1 |
+| 1 | 0.5 |
+| 2 | 0.25 |
+| 3 | 0.125 |
+| 4 | 0.0625 |
+
+## 5. Measurement and safety [established]
+
+Becquerel (Bq) measures activity in decays per second. Gray (Gy) measures absorbed energy per unit mass. Sievert (Sv) is used for radiation protection quantities that account for biological effects. These units are not interchangeable. A detector reading requires context, calibration and qualified interpretation. Never acquire or open radioactive sources for a home tutorial. If an unknown item bears a radiation warning, avoid handling it and seek local emergency or radiation-safety guidance. Medical imaging and treatment require qualified professionals.
+
+## 6. Nuclear science through cosmic history [established]
+
+The early hot universe produced light nuclei; later cooling allowed neutral atoms to form. Gravity assembled stars and galaxies. Stellar nuclear reactions and explosive astrophysical events contributed to the abundance of heavier elements. Planetary material inherited these elements. Chemistry, biological evolution and nervous systems developed much later. The precise origin of subjective consciousness is unresolved. Previous universal collapses and parallel universes in Zero Circle are speculative, not established stages.
+
+## 7. Nuclear science applications [established]
+
+- Astronomy: stellar spectra and element formation.
+- Medicine: diagnostic imaging and medically supervised radiation treatment.
+- Archaeology: radioactive dating based on isotope measurements and calibrated models.
+- Industry: nondestructive inspection and measurement.
+- Electricity: regulated nuclear electricity generation.
+- Research: nuclear structure, fundamental interactions and materials science.
+
+Historical figures: Henri Becquerel investigated radioactivity; Marie and Pierre Curie advanced its study; Ernest Rutherford developed nuclear models; James Chadwick identified the neutron; Lise Meitner and Otto Frisch explained nuclear fission. Their work belongs to experimental physics, not occult literature.
+
+## 8. Anton Szandor LaVey [historical]
+
+LaVey (1930–1997) founded the Church of Satan in 1966 and published The Satanic Bible in 1969. His approach emphasized individualism, self-assertion and symbolic opposition to traditional religious authority. His Satanism was atheistic rather than worship of a literal supernatural being. His theatrical and ritual interests are cultural and psychological subjects, not nuclear physics. Details of his early biography are disputed.
+
+### Philosophical links to the notebook
+
+Nietzsche's critique of inherited authority and the notebook's interest in Ayn Rand can be compared with LaVey's individualism, without treating these authors as identical. The proposed Death Metal Math principle of independent verification is useful here: an assertion requires evidence regardless of who makes it. LaVey did not establish a nuclear equation or experimentally verified occult energy in the sources consulted.
+
+## 9. Necronomicon and Eldritch concepts [fiction and history]
+
+H. P. Lovecraft invented the Necronomicon as a fictional book in his weird fiction. Abdul Alhazred is its fictional author. Brown University preserves material relating to Lovecraft's fictional history of the book. Later publications with that title do not establish an ancient original. Cosmic horror uses the limits of human knowledge, vast space, unfamiliar geometry and cosmic indifference as literary themes. These can inspire mathematical visualizations, but cannot serve as evidence for nuclear processes.
+
+A useful notebook distinction: an Eldritch operator may be a named mathematical transformation; it is not a demonstrated supernatural physical interaction. A non-Euclidean geometry is a rigorous mathematical structure, not evidence of spirits.
+
+## 10. Ecto subjects [terminology]
+
+| Term | Domain | Meaning |
+|---|---|---|
+| Ecto- | Etymology | Outside or external |
+| Ectoplasm | Cell biology | Peripheral gel-like cytoplasm in organisms such as amoebas |
+| Endoplasm | Cell biology | More internal cytoplasm |
+| Ectoderm | Developmental biology | Outer embryonic germ layer |
+| Ectoplasm / teleplasm | Spiritualist history | Alleged material manifestations, not scientifically established |
+| Plasma | Physics | Ionized matter with collective electromagnetic behavior |
+| Plasma | Biology | Liquid component of blood |
+| Ecto field | Proposed notebook label | Undefined unless an explicit model is supplied |
+
+Charles Richet was associated with historical psychical research and ectoplasm terminology. Claims of spiritual ectoplasm have not established a new physical substance. Biological ectoplasm is observable cellular material and is unrelated to nuclear plasma. A Nobel Prize or scientific reputation does not validate unrelated claims.
+
+## 11. Zero Circle connections [mathematical / proposed]
+
+The notebook defines phase $Z=e^{i\theta}$ and phase addition $Z_1\oplus Z_2=e^{i(\theta_1+\theta_2)}$. Its hyperfinite model is $E_H=\alpha H\varepsilon^2=\alpha/H$ when $\varepsilon=1/H$. These are mathematical definitions; the latter is not an experimentally verified nuclear energy law.
+
+### Phase versus decay tutorial
+
+A useful dimensionless visualization is $F(s)=2^{-s}e^{i2\pi s}$, where s is elapsed time measured in hypothetical half-lives. Its magnitude is $2^{-s}$ and its angle is $2\pi s$ modulo a full turn. At s=0, F=1; at s=1, F=1/2; at s=1/2, F=−1/√2. The phase is an added visualization convention, not a prediction of nuclear decay phase.
+
+### Hyperfinite example
+
+For α=1 and finite H=10, ε=0.1, the notebook expression equals 0.1. At H=100 it equals 0.01. The sequence tends to zero. A genuine unlimited hyperinteger belongs to a specified nonstandard number system; a large finite integer is not itself unlimited.
+
+### Ecto boundary analogy
+
+The boundary of a circle separates an interior and an exterior in the plane. A circle of radius r satisfies $x^2+y^2=r^2$. For r=1, (0,0) is interior, (1,0) is boundary and (2,0) is exterior. This is a rigorous geometric analogy for the prefix ecto-, not a physical model of spirits or nuclear structure.
+
+## 12. Symbol legend
+
+| Symbol | Meaning here | Chapter |
+|---|---|---|
+| Z | Atomic number, or custom phase depending on context | 2, 11 |
+| N | Neutron number or undecayed population | 2, 4 |
+| A | Mass number | 2 |
+| α | Alpha particle or notebook coefficient | 4, 11 |
+| β | Beta radiation | 4 |
+| γ | Gamma radiation | 4 |
+| λ | Decay constant | 4 |
+| θ | Phase angle | 11 |
+| π | Circle constant | 11 |
+| ε | Hyperfinite step | 11 |
+| H | Number of steps / hyperinteger | 11 |
+| e | Euler constant | 4, 11 |
+| i | Imaginary unit | 11 |
+| ⊕ | Zero Circle phase addition | 11 |
+| ∞ | Infinity, not an ordinary real number | 11 |
+| Mα | Mirror transformation | 17 |
+| z̄ | Complex conjugate | 17 |
+| P̂ | Spatial parity operator | 17 |
+| F(s) | Proposed Ecto field, distinct from the decay visualization | 18 |
+| δtot | Total molecular deviation | 18 |
+| Pchem | Pressure Chem measurement | 18 |
+| Ω | Environmental operator | 18 |
+| d | Relative deviation | 18 |
+| GAL, d∞ | Custom notation and residual tail | 18 |
+
+## 13. Safe software tutorial
+
+This pure Python example computes normalized fractions and a mathematical phase visualization. No radioactive materials, physical apparatus or source data are required.
+
+```python
+import cmath
+import math
+for k in range(9):
+    s = k / 2
+    fraction = 2 ** (-s)
+    phase = fraction * cmath.exp(2j * math.pi * s)
+    print(f'{s:4.1f} {fraction:.6f} {phase.real:+.6f} {phase.imag:+.6f}j')
+```
+
+## 14. Practice and answers
+
+1. Carbon-13 has 6 protons. How many neutrons? **7**.
+2. Are isotopes and ions identical? **No; isotopes differ in neutron number, ions in charge.**
+3. What fraction remains after five half-lives? **1/32**.
+4. Does nuclear decay require circular motion in the Zero Circle model? **No.**
+5. Is biological ectoplasm proof of spiritual ectoplasm? **No.**
+6. Is the Necronomicon a verified ancient nuclear manual? **No; Lovecraft invented it.**
+7. What does the phase visualization magnitude equal at s=2? **1/4**.
+8. What must a proposed new physical force provide? **A measurable definition, testable predictions and independently reproducible evidence.**
+
+## 15. Research notebook protocol
+
+For each new claim record its exact source, definitions, units, assumptions, mathematical derivation, predicted observation, possible alternative explanations, and independent evidence. Mark the status as established, historical, fictional, proposed or unresolved. Do not infer nuclear phenomena from a shared word such as energy, plasma, collapse or nucleus. Preserve original Ecto equations when they become available; do not invent them and attribute them to Max C. Smith.
+
+## 16. Sources
+
+- [NRC radiation basics](https://www.nrc.gov/facilities-safety/radiation-protection/radiation-and-its-health-effects/radiation-basics)
+- [NRC atomic and radiation fundamentals](https://www.nrc.gov/docs/ML1117/ML111720077.pdf)
+- [Britannica: Anton LaVey](https://www.britannica.com/biography/Anton-LaVey)
+- [Britannica: Church of Satan](https://www.britannica.com/topic/Church-of-Satan)
+- [Brown University: History of the Necronomicon](https://repository.library.brown.edu/studio/item/bdr:425245/)
+- [Brown University Lovecraft collection](https://library.brown.edu/collatoz/info.php?id=73)
+- [Ectoplasm: historical and biological meanings](https://science.howstuffworks.com/science-vs-myth/unexplained-phenomena/ectoplasm.htm)
+- Notebook: Zero Circle Mathematics — Full System Guide; Briefing on All Uploaded Sources; Briefing on Uploaded Mathematical Visualizations.
+
+## 17. Mirror chapter: Anton quantitative transformations, optics and nuclear symmetry
+
+### Standard mirror transformations
+
+Conventional coordinate geometry, included as the foundation for the proposed Anton quantitative mirror system; not a recovered original Anton equation.
+
+| Transformation | Formula | Example for (3,4) |
+|---|---|---|
+| Across x-axis | $(x,y)\mapsto(x,-y)$ | (3,-4) |
+| Across y-axis | $(x,y)\mapsto(-x,y)$ | (-3,4) |
+| Through origin | $(x,y)\mapsto(-x,-y)$ | (-3,-4) |
+| Across y=x | $(x,y)\mapsto(y,x)$ | (4,3) |
+| Across y=-x | $(x,y)\mapsto(-y,-x)$ | (-4,-3) |
+
+For $z=x+iy=re^{i\theta}$, the corresponding operations are $\bar z$, $-\bar z$, $-z$, $i\bar z$, and $-i\bar z$, respectively. The first three change phase to $-\theta$, $\pi-\theta$, and $\theta+\pi$ modulo $2\pi$. The origin transformation is a half-turn, not a line reflection.
+
+Reflection across a line through the origin at angle $\alpha$ is
+
+$$M_\alpha(z)=e^{2i\alpha}\bar z.$$
+
+Hence $M_\alpha^2(z)=z$ and $|M_\alpha(z)|=|z|$.
+
+### Slope and hidden pairs
+
+$$m=\frac{y_2-y_1}{x_2-x_1},\qquad x_2\ne x_1.$$
+
+Reflection across either coordinate axis reverses the slope; reflection through the origin preserves it. A vertical line has undefined slope. Reflection across $y=x$ reciprocates nonzero finite slopes.
+
+Example: points (1,2) and (3,6) have slope 2. Their x-axis reflections (1,-2) and (3,-6) have slope -2. Applying the same reflection again recovers the original points. A known mirror rule and one point determine its image, but symmetry alone cannot uniquely determine two unknown coordinates without extra constraints.
+
+```python
+def mirror(x, y, axis='x'):
+    return {'x': (x,-y), 'y': (-x,y), 'origin': (-x,-y),
+            'diagonal': (y,x), 'antidiagonal': (-y,-x)}[axis]
+
+assert mirror(*mirror(3,4,'x'),'x') == (3,4)
+```
+
+
+
+### Mirror symmetry in physics and optics
+
+A plane mirror reverses the coordinate normal to its surface. In three dimensions, for a unit normal $\mathbf n$ and a plane through $\mathbf a$, the reflected point is
+
+$$\mathbf r'=\mathbf r-2[(\mathbf r-\mathbf a)\cdot\mathbf n]\mathbf n.$$
+
+For the plane x=0, (3,4,5) becomes (-3,4,5). In optics, the angle of reflection equals the angle of incidence, measured from the normal. This describes ordinary optical reflection, not the reflection of arbitrary nuclear radiation.
+
+### Nuclear mirror concepts and parity
+
+Mirror nuclei are pairs whose proton and neutron counts are exchanged, for example helium-3 and tritium. They are not optical reflections of one another. Nuclear parity refers to spatial inversion, $\mathbf r\mapsto-\mathbf r$; the parity operator satisfies $\hat P^2=I$. Weak interactions can violate parity symmetry. Neither mirror nuclei nor parity imply a supernatural mirror world.
+
+### Anton quantitative mirror and Ecto boundary [proposed]
+
+The mirror update supplies conventional geometry as a foundation for a proposed Anton quantitative mirror system, not an established LaVey formula. With $Z=e^{i\theta}$, reflection across an axis at angle α gives $M_\alpha(Z)=e^{i(2\alpha-\theta)}$. At α=0 the phases θ and −θ form a conjugate pair. Both have modulus one. For the decay visualization in chapter 11, reflecting across the real axis changes the phase sign while preserving the normalized magnitude $2^{-s}$. This is a visualization only, not reversal of radioactive decay.
+
+The Ecto boundary separates a mathematically defined interior and exterior. A mirror may map known points across a boundary, but it cannot establish hidden matter, supernatural entities or unseen geometry without independent information. In the Mirror Projector and reconstruction discussions, inferred rear surfaces must be identified as estimates, not measurements. Symmetry alone does not determine an arbitrary hidden surface.
+
+### Additional legend and exercises
+
+| Symbol | Meaning |
+|---|---|
+| $M_\alpha$ | Reflection across a line at angle α |
+| $\bar z$ | Complex conjugate |
+| $\mathbf n$ | Unit normal |
+| $\mathbf a$ | Point on reflection plane |
+| $\hat P$ | Spatial parity operator |
+| $I$ | Identity operator |
+
+1. Reflect (3,4) twice across the x-axis. Answer: (3,4).
+2. Reflect phase π/3 across the real axis. Answer: −π/3 modulo 2π.
+3. Does mirror symmetry recover an unknown object uniquely from one photograph? No.
+4. Does phase reflection reverse decay? No; the normalized magnitude is unchanged.
+
+## 18. Ecto Energy, Infinitesimal Crossover and Pressure Chem Mathematics
+
+### 18.1 Original research objectives
+
+The June 26, 2026 discussion connects Ecto Energy, Pressure Chem, Tama Quantitative Breakdown, Calculus Quantitative Breakdown, Meacham equations, molecular deviations, infinitesimal crossover, dynamic chemical symbiosis and unlimited molecular deviation indexing. The proposed 99.99% free-flowing energy reference is an assumption, not a measured property of atoms. The research requested 5,000 possible water deviation indices and a generalization to unlimited indices; indexing does not demonstrate that distinct stable water molecules or equivalent chemical properties exist.
+
+### 18.2 Recovered notation
+
+| Symbol | Intended application | Recovery status |
+|---|---|---|
+| $F(s)$ | Proposed Ecto field function | Name recovered; definition missing |
+| $\delta_{\mathrm{tot}}$ | Total molecular deviation | Name recovered; equation missing |
+| $P_{\mathrm{chem}}$ | Pressure Chem measurement | Name recovered; equation missing |
+| $\pi$ | Zero Circle and harmonic reference | Established constant |
+| $\varepsilon$ | Infinitesimal deviation | Related foundation |
+| $x$ | Variable deviation index | Research objective |
+| $\Omega$ | Pressure Chem environmental operator | Related software notation |
+
+The three Ecto-specific quantities were requested together in the original discussion. No unique formula linking them was recovered. The function F in the decay illustration in chapter 11 is a separate tutorial convention, not the recovered Ecto field.
+
+### 18.3 Recovered Pressure Chem deviation formula
+
+$$d(x,x_0)=\frac{x-x_0}{x_0},\qquad x_0\ne0.$$
+
+Its algebraic inverse is
+
+$$x=x_0(1+d).$$
+
+Indexed form: $d_j=(x_j-x_{j,0})/x_{j,0}$. These ratios are dimensionless when the numerator and denominator have the same units. Example using abstract measurements: baseline 100, adjusted 101, deviation 0.01 or 1%; inverse gives 101. This is arithmetic, not a method for changing a molecule.
+
+### 18.4 Original Zero Circle hyperfinite energy foundation
+
+$$E_H=\sum_{k=1}^{H}e_k=\alpha H\varepsilon^2=\alpha\varepsilon=\frac{\alpha}{H},\qquad \varepsilon=\frac1H.$$
+
+This identity assumes equal contributions $e_k=\alpha\varepsilon^2$ and the specified step. It is the documented Zero Circle mathematical model, not a verified nuclear energy law or a recovered Ecto-specific equation.
+
+### 18.5 Related Meacham, GAL and phase foundations
+
+The mathematical screenshot records the Meacham relation
+
+$$\frac{x\sqrt{-y}}{y\sqrt{-x}}=\frac{-y\sqrt{x}}{-x\sqrt{y}}.$$
+
+Nonzero denominators and consistent radical branches are required. Its appearance in the research discussion does not establish a molecular mechanism.
+
+The GAL screenshot records the custom notation
+
+$$\pi=G_{AL}(3)=\operatorname{st}(\pi)+d_\infty.$$
+
+This is transcribed notation; the exact definition of GAL and the residual is not recovered. In standard nonstandard analysis ordinary real pi has standard part pi and zero residual.
+
+Zero Circle operations from the guide:
+
+$$Z=e^{i\theta},\quad Z_1\oplus Z_2=e^{i(\theta_1+\theta_2)},\quad Z_1\ominus Z_2=e^{i(\theta_1-\theta_2)}.$$
+
+$$Z_1\otimes Z_2=e^{i\theta_1\theta_2},\quad Z_1\oslash Z_2=e^{i\theta_1/\theta_2},\quad \theta_2\ne0.$$
+
+$$\frac{d}{d\theta}e^{i\theta}=ie^{i\theta},\qquad \int e^{i\theta}d\theta=\frac{e^{i\theta}}{i}+C.$$
+
+### 18.6 Research sources and unresolved definitions
+
+- [June 26 Ecto and Pressure Chem conversation](https://m365.cloud.microsoft/chat/conversation/19:xYkyzwnrJeCYONKJGzo7_onw_IBy5qiaWswU2iP2iQk1@thread.v2)
+- [Pressure Chem software conversation](https://m365.cloud.microsoft/chat/conversation/19:Fh_7gNo3KrqsWll50rED4RamvS8y2xuK3FaEERz1cxs1@thread.v2)
+- Zero Circle Mathematics — Full System Guide, sections 2, 3 and 6.
+- Screenshot 2026-06-04 174943 - Copy.png (GAL).
+- Screenshot 2026-06-03 202604.png (Meacham).
+
+The original Ecto field definition, total deviation aggregation and Pressure Chem mapping remain unresolved. Preserve them when recovered rather than substituting unrelated mirror mathematics or attributing invented formulas to Max C. Smith. No physical or nuclear validation is implied.
+
+
+Error
+----------------------------------------------
+# Zero Circle Nuclear Science Wiki and Tutorial
+
+Research companion for Max C. Smith | Death Metal Math / Zero Circle Science
+
 **Mirror edition:** the original sixteen chapters are retained, with chapter 17 integrating the Mirror Update and additional explanatory connections.
 
 ## 1. Scope and evidence legend
