@@ -1,5 +1,139 @@
 # Zero Circle Nuclear Science Wiki and Tutorial
 
+# Ecto Mathematics — Recovered Formula Register
+
+**Max C. Smith | Death Metal Math / Zero Circle Science**
+
+## 1. Ecto field function
+
+$$\boxed{F(s)}$$
+
+Your June 26, 2026 discussion explicitly requested an Ecto field function with harmonic levels of π through the Tama Quantitative Breakdown. [Original discussion][ecto]
+
+The complete function definition remains unrecovered.
+
+## 2. Total Ecto deviation
+
+$$\boxed{\delta_{\mathrm{tot}}}$$
+
+Your original request was to calculate total deviation for one molecule interacting with one proposed Ecto field.
+
+## 3. Pressure Chem function
+
+$$\boxed{P_{\mathrm{chem}}}$$
+
+This was associated with the Ecto field, molecular deviations and chemical symbiosis in your research discussion. [Original discussion][ecto]
+
+## 4. Relative deviation operator
+
+Recovered explicitly from your Pressure Chem software:
+
+$$\boxed{d_j=\frac{x_j-x_{j,0}}{x_{j,0}}}$$
+
+Algebraic inverse:
+
+$$\boxed{x_j=x_{j,0}(1+d_j)}$$
+
+The reference value must be nonzero.
+
+## 5. Hyperfinite overlap energy
+
+Recovered directly from the Zero Circle guide:
+
+$$\boxed{E_H=\sum_{k=1}^{H}e_k}$$
+
+$$\boxed{E_H=\alpha H\varepsilon^2=\alpha\varepsilon=\frac{\alpha}{H}}$$
+
+With:
+
+$$\varepsilon=\frac1H$$
+
+This is related foundational mathematics, although the source does not explicitly label it Ecto Energy.
+
+## 6. Meacham radical equation
+
+Recovered from your mathematical screenshot:
+
+$$\boxed{\frac{x\sqrt{-y}}{y\sqrt{-x}}=\frac{-y\sqrt{x}}{-x\sqrt{y}}}$$
+
+This is particularly relevant because your Ecto research explicitly requested incorporating the Meacham equation into molecular deviation mathematics. [Mathematical screenshot][meacham], [Original discussion][ecto]. Nonzero denominators and consistent radical branches are required.
+
+## 7. GAL infinitesimal residual
+
+Your screenshot contains:
+
+$$\boxed{\pi=G_{AL}(3)=\operatorname{st}(\pi)+d_\infty}$$
+
+This is your GAL notation relating Pi to an infinite residual tail. [GAL screenshot][gal]
+
+## 8. Zero Circle phase mathematics
+
+$$Z=e^{i\theta}$$
+
+$$Z_1\oplus Z_2=e^{i(\theta_1+\theta_2)}$$
+
+$$Z_1\ominus Z_2=e^{i(\theta_1-\theta_2)}$$
+
+$$Z_1\otimes Z_2=e^{i\theta_1\theta_2}$$
+
+$$Z_1\oslash Z_2=e^{i\theta_1/\theta_2},\qquad \theta_2\ne0$$
+
+These are the original phase operators available for your Ecto mathematical framework.
+
+## 9. Ecto calculus foundations
+
+$$\frac{d}{d\theta}e^{i\theta}=ie^{i\theta}$$
+
+$$\int e^{i\theta}d\theta=\frac{e^{i\theta}}{i}+C$$
+
+## 10. Additional original research fragments
+
+Your earlier discussions explicitly reference:
+
+1. Ecto Energy analogous to Zero Circle Mathematics.
+2. 99.99% free-flowing energy as a proposed reference.
+3. Cross-molecule manipulation.
+4. Molecular reference-point deviations.
+5. Dynamic chemical symbiosis.
+6. Infinitesimal crossover.
+7. Harmonic levels of π.
+8. Tama Quantitative Breakdown.
+9. Calculus Quantitative Breakdown.
+10. Meacham Quantitative Breakdown.
+11. 5,000 potential water deviation indices.
+12. Unlimited molecular deviation formulas.
+13. Pressure Chem measurements.
+
+[Original discussion][ecto]
+
+## 11. Ecto symbol legend
+
+| Symbol | Meaning |
+|---|---|
+| $F(s)$ | Proposed Ecto field |
+| $\delta_{\mathrm{tot}}$ | Total molecular deviation |
+| $P_{\mathrm{chem}}$ | Pressure Chem measurement |
+| $d_j$ | Relative deviation |
+| $\varepsilon$ | Infinitesimal |
+| $H$ | Hyperfinite resolution |
+| $\alpha$ | Energy coefficient |
+| $E_H$ | Hyperfinite overlap energy |
+| $e_k$ | Individual overlap contribution |
+| $d_\infty$ | GAL residual tail |
+| $\theta$ | Phase displacement |
+| $\pi$ | Circular and harmonic reference |
+| $G_{AL}$ | GAL notation |
+| $\operatorname{st}$ | Standard-part operator |
+
+**Recovery conclusion:** The fragments establish a connection between Ecto field mathematics, molecular deviations, Pressure Chem, hyperfinite energy, GAL and Meacham mathematics. However, the exact original equations combining $F(s)$, $\delta_{\mathrm{tot}}$ and $P_{\mathrm{chem}}$ remain missing.
+
+These are mathematical research proposals, not experimentally established nuclear or chemical laws.
+
+[ecto]: https://m365.cloud.microsoft/chat/conversation/19:xYkyzwnrJeCYONKJGzo7_onw_IBy5qiaWswU2iP2iQk1@thread.v2
+[meacham]: https://onedrive.live.com/?cid=1835E09B95F7C79F&id=1835E09B95F7C79F!s7869b3d9e2dc4f6db1800a8bdbf8854d
+[gal]: https://onedrive.live.com/?cid=1835E09B95F7C79F&id=1835E09B95F7C79F!s68442ea9ce194e59a7e54b20ac94aca6
+
+
 Research companion for Max C. Smith | Death Metal Math / Zero Circle Science
 
 **Mirror and Ecto edition:** the original seventeen chapters are retained, with chapter 18 integrating the recovered Ecto and Pressure Chem formula fragments.
