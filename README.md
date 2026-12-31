@@ -3,49 +3,6 @@ Licensed Under Creative Commons No Derivatives Non-Commercial Open-Source
 
 # UPDATED TO INCLUDE ULTIMATE POWER CORRUPTION
 
-## 6. Copyable Python reference implementation
-
-```python
-from math import isfinite, isclose
-
-def upce(weights, accountability, repair=0.0):
-    w = tuple(float(x) for x in weights)
-    if not w or any(not isfinite(x) or x < 0 for x in w):
-        raise ValueError('Expected nonnegative finite weights')
-    if not isclose(sum(w), 1.0, rel_tol=0, abs_tol=1e-12):
-        raise ValueError('Weights must sum to one')
-    if not 0 <= accountability <= 1 or not 0 <= repair <= 1:
-        raise ValueError('Accountability and repair must be in [0, 1]')
-    P = sum(x*x for x in w)
-    new = tuple((1-repair)*x + repair/len(w) for x in w)
-    P_new = sum(x*x for x in new)
-    return {'P': P, 'C': P*(1-accountability),
-            'weights_next': new, 'P_next': P_new,
-            'C_next': P_new*(1-accountability)}
-
-print(upce([1, 0, 0, 0], 0.5, 0.5))
-```
-
-## Sources and status
-
-- Previous unified wiki: `Death_Metal_Math_Unified_Wiki_Updated.md`, section “Ultimate power corrupts.”
-- [Lord Acton, Acton–Creighton Correspondence (1887)](https://oll.libertyfund.org/titles/acton-acton-creighton-correspondence).
-- [Nietzsche, The Gay Science, Book III, section 125](https://americanliterature.com/author/friedrich-nietzsche/book/the-gay-science/book-third).
-- Concentration, accountability, repair and feedback are proposed notebook models; the repeated-step formulas and implementation are editorial extensions.
-
-## Appendix: original unified-wiki passage (verbatim)
-
-### Ultimate power corrupts
-
-The user's wording is the heading; Lord Acton's related historical formulation in his 1887 correspondence with Mandell Creighton is that power tends to corrupt and absolute power corrupts absolutely. His concern was consistent moral accountability, not a mathematical law. [Acton correspondence](https://oll.libertyfund.org/titles/acton-acton-creighton-correspondence).
-
-Proposed Authority–Liberation model: let nonnegative weights $w_i$ sum to 1 and represent fractions of decision authority. Concentration $P=\sum_i w_i^2$ lies in [1/n,1] for n agents. Let $a\in[0,1]$ represent independent accountability. Define a hypothetical risk index $C=P(1-a)$; this is a chosen dimensionless model, not a measured law of human behavior. Four equal agents give P=1/4; one dominant agent gives P=1. If a=1/2, C is 1/8 versus 1/2. Perfect accountability in this model makes C=0 regardless of concentration; whether that assumption is realistic is an empirical question.
-
-A proposed repair update toward uniform authority is $w_i'=(1-\lambda)w_i+\lambda/n$ for $0\le\lambda\le1$. It preserves nonnegativity and normalization. Writing $P=1/n+\sum_i(w_i-1/n)^2$ proves $P'=1/n+(1-\lambda)^2(P-1/n)$. The excess concentration contracts for positive lambda. This is a valid algebraic theorem of the chosen model, not proof of a universal social theory.
-
-Software translation: one unchecked optimization, rounding step, or controller must not be allowed to silently overwrite all evidence of error. Use independent tests, reversible state, bounded parameters, and retained residuals. In a feedback loop $e_{k+1}=g e_k$, errors contract for |g|<1, persist in magnitude for |g|=1, and amplify for |g|>1. Example e0=0.01 and g=2 gives e10=10.24; g=1/2 gives e10=0.000009765625. This models error amplification, not political corruption.
-
-
 
 
 # Death Metal Math — Unified Notebook Wiki
@@ -1610,7 +1567,6 @@ The HSN interpretation connects Heidegger's contextual existence to specifying d
 
 ### Ultimate power corrupts
 
-
 FULL ULTIMATE POWER CORRUPTION ENGINE
 
 # UPDATE — Ultimate Power Corruption Engine (UPCE)
@@ -1696,6 +1652,49 @@ $$\boxed{E_t=E_0g^t}.$$
 - $|g|<1$: contraction toward zero.
 
 Example: $E_0=0.01$, $t=10$. For $g=2$, $E_{10}=10.24$; for $g=1/2$, $E_{10}=0.000009765625$. Negative gains alternate sign. This recurrence is a separate feedback-error model and is not automatically identical to C.
+
+## 6. Copyable Python reference implementation
+
+```python
+from math import isfinite, isclose
+
+def upce(weights, accountability, repair=0.0):
+    w = tuple(float(x) for x in weights)
+    if not w or any(not isfinite(x) or x < 0 for x in w):
+        raise ValueError('Expected nonnegative finite weights')
+    if not isclose(sum(w), 1.0, rel_tol=0, abs_tol=1e-12):
+        raise ValueError('Weights must sum to one')
+    if not 0 <= accountability <= 1 or not 0 <= repair <= 1:
+        raise ValueError('Accountability and repair must be in [0, 1]')
+    P = sum(x*x for x in w)
+    new = tuple((1-repair)*x + repair/len(w) for x in w)
+    P_new = sum(x*x for x in new)
+    return {'P': P, 'C': P*(1-accountability),
+            'weights_next': new, 'P_next': P_new,
+            'C_next': P_new*(1-accountability)}
+
+print(upce([1, 0, 0, 0], 0.5, 0.5))
+```
+
+## Sources and status
+
+- Previous unified wiki: `Death_Metal_Math_Unified_Wiki_Updated.md`, section “Ultimate power corrupts.”
+- [Lord Acton, Acton–Creighton Correspondence (1887)](https://oll.libertyfund.org/titles/acton-acton-creighton-correspondence).
+- [Nietzsche, The Gay Science, Book III, section 125](https://americanliterature.com/author/friedrich-nietzsche/book/the-gay-science/book-third).
+- Concentration, accountability, repair and feedback are proposed notebook models; the repeated-step formulas and implementation are editorial extensions.
+
+## Appendix: original unified-wiki passage (verbatim)
+
+### Ultimate power corrupts
+
+The user's wording is the heading; Lord Acton's related historical formulation in his 1887 correspondence with Mandell Creighton is that power tends to corrupt and absolute power corrupts absolutely. His concern was consistent moral accountability, not a mathematical law. [Acton correspondence](https://oll.libertyfund.org/titles/acton-acton-creighton-correspondence).
+
+Proposed Authority–Liberation model: let nonnegative weights $w_i$ sum to 1 and represent fractions of decision authority. Concentration $P=\sum_i w_i^2$ lies in [1/n,1] for n agents. Let $a\in[0,1]$ represent independent accountability. Define a hypothetical risk index $C=P(1-a)$; this is a chosen dimensionless model, not a measured law of human behavior. Four equal agents give P=1/4; one dominant agent gives P=1. If a=1/2, C is 1/8 versus 1/2. Perfect accountability in this model makes C=0 regardless of concentration; whether that assumption is realistic is an empirical question.
+
+A proposed repair update toward uniform authority is $w_i'=(1-\lambda)w_i+\lambda/n$ for $0\le\lambda\le1$. It preserves nonnegativity and normalization. Writing $P=1/n+\sum_i(w_i-1/n)^2$ proves $P'=1/n+(1-\lambda)^2(P-1/n)$. The excess concentration contracts for positive lambda. This is a valid algebraic theorem of the chosen model, not proof of a universal social theory.
+
+Software translation: one unchecked optimization, rounding step, or controller must not be allowed to silently overwrite all evidence of error. Use independent tests, reversible state, bounded parameters, and retained residuals. In a feedback loop $e_{k+1}=g e_k$, errors contract for |g|<1, persist in magnitude for |g|=1, and amplify for |g|>1. Example e0=0.01 and g=2 gives e10=10.24; g=1/2 gives e10=0.000009765625. This models error amplification, not political corruption.
+
 
 ## 5. Philosophy and software interpretation
 
